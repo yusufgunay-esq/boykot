@@ -1,7 +1,11 @@
 {
  "surum": 1,
- "guncelleme": "2026-11-28T07:55:40.182Z",
+ "guncelleme": "2026-11-28T20:11:28.807Z",
  "kaynaklar": [
+  {
+   "ad": "GDELT DOC 2.0",
+   "url": "https://api.gdeltproject.org/"
+  },
   {
    "ad": "BDS Movement",
    "url": "https://bdsmovement.net/rss.xml"
@@ -17,11 +21,18 @@
  ],
  "haberler": [
   {
-   "sirketId": "bright-dairy",
-   "baslik": "Denied entry, Francesca Albanese to leave Costa Rica after second night at airport",
-   "url": "https://middleeasteye.net/live-blog/live-blog-update/denied-entry-francesca-albanese-leave-costa-rica-after-second-night",
-   "kaynakAd": "Middle East Eye",
-   "tarih": "2026-11-28T01:53:35.000Z"
+   "sirketId": "teva",
+   "baslik": "TEVA - actie van ShineforPalestine op het Possozplein in HALLE",
+   "url": "https://editiepajot.com/artikels/halle/teva-actie-van-shineforpalestine-op-het-possozplein-halle",
+   "kaynakAd": "editiepajot.com",
+   "tarih": "2026-11-28T09:45:00.000Z"
+  },
+  {
+   "sirketId": "jcb",
+   "baslik": "बेटी की बारात के लिए पिता ने खुद बनाई सड़क : बोले - JE ने नहीं सुनी बात , JCB भी नहीं भेजी ; ग्रामीणों के साथ फावड़ा - बेलचा लेकर जुटे - Munakot Road Repair",
+   "url": "https://bhaskar.com/local/uttarakhand/pithoragarh/news/munakot-gurumtoli-govind-joshi-road-repair-daughter-wedding-pithoragarh-139821306.html",
+   "kaynakAd": "bhaskar.com",
+   "tarih": "2026-11-28T04:30:00.000Z"
   }
  ]
 }
