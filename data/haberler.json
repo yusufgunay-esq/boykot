@@ -1,14 +1,10 @@
 {
  "surum": 1,
- "guncelleme": "2026-11-29T07:35:08.917Z",
+ "guncelleme": "2026-11-29T20:37:26.371Z",
  "kaynaklar": [
   {
    "ad": "BDS Movement",
    "url": "https://bdsmovement.net/rss.xml"
-  },
-  {
-   "ad": "The Electronic Intifada",
-   "url": "https://electronicintifada.net/rss.xml"
   },
   {
    "ad": "Middle East Eye",
@@ -21,18 +17,18 @@
  ],
  "haberler": [
   {
-   "sirketId": "yes",
-   "baslik": "Joint letter urges Macron to veto Lana Nusseibeh’s bid to lead UN",
-   "url": "https://middleeasteye.net/news/joint-letter-urges-macron-veto-un-bid-uaes-nusseibeh",
-   "kaynakAd": "Middle East Eye",
-   "tarih": "2026-11-28T23:27:47.000Z"
+   "sirketId": "meta",
+   "baslik": "Why is India’s main opposition party protesting against Meta?",
+   "url": "https://aljazeera.com/news/2026/11/29/why-is-indias-main-opposition-party-protesting-against-meta?traffic_source=rss",
+   "kaynakAd": "Al Jazeera",
+   "tarih": "2026-11-29T15:45:59.000Z"
   },
   {
-   "sirketId": "elbit",
-   "baslik": "Belgium funds \"green\" satellite project benefiting Israel's Elbit Systems",
-   "url": "https://electronicintifada.net/blogs/david-cronin/belgium-funds-green-satellite-project-benefiting-israels-elbit-systems",
-   "kaynakAd": "The Electronic Intifada",
-   "tarih": "2026-11-19T08:21:11.000Z"
+   "sirketId": "airbnb",
+   "baslik": "Dakhla: The Western Sahara city Morocco wants to turn into a tourism powerhouse",
+   "url": "https://middleeasteye.net/news/dakhla-western-sahara-city-morocco-wants-turn-tourism-powerhouse",
+   "kaynakAd": "Middle East Eye",
+   "tarih": "2026-11-29T09:47:34.000Z"
   }
  ]
 }
