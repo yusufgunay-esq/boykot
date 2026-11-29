@@ -1,14 +1,14 @@
 {
  "surum": 1,
- "guncelleme": "2026-11-28T20:11:28.807Z",
+ "guncelleme": "2026-11-29T07:35:08.917Z",
  "kaynaklar": [
-  {
-   "ad": "GDELT DOC 2.0",
-   "url": "https://api.gdeltproject.org/"
-  },
   {
    "ad": "BDS Movement",
    "url": "https://bdsmovement.net/rss.xml"
+  },
+  {
+   "ad": "The Electronic Intifada",
+   "url": "https://electronicintifada.net/rss.xml"
   },
   {
    "ad": "Middle East Eye",
@@ -21,18 +21,18 @@
  ],
  "haberler": [
   {
-   "sirketId": "teva",
-   "baslik": "TEVA - actie van ShineforPalestine op het Possozplein in HALLE",
-   "url": "https://editiepajot.com/artikels/halle/teva-actie-van-shineforpalestine-op-het-possozplein-halle",
-   "kaynakAd": "editiepajot.com",
-   "tarih": "2026-11-28T09:45:00.000Z"
+   "sirketId": "yes",
+   "baslik": "Joint letter urges Macron to veto Lana Nusseibeh’s bid to lead UN",
+   "url": "https://middleeasteye.net/news/joint-letter-urges-macron-veto-un-bid-uaes-nusseibeh",
+   "kaynakAd": "Middle East Eye",
+   "tarih": "2026-11-28T23:27:47.000Z"
   },
   {
-   "sirketId": "jcb",
-   "baslik": "बेटी की बारात के लिए पिता ने खुद बनाई सड़क : बोले - JE ने नहीं सुनी बात , JCB भी नहीं भेजी ; ग्रामीणों के साथ फावड़ा - बेलचा लेकर जुटे - Munakot Road Repair",
-   "url": "https://bhaskar.com/local/uttarakhand/pithoragarh/news/munakot-gurumtoli-govind-joshi-road-repair-daughter-wedding-pithoragarh-139821306.html",
-   "kaynakAd": "bhaskar.com",
-   "tarih": "2026-11-28T04:30:00.000Z"
+   "sirketId": "elbit",
+   "baslik": "Belgium funds \"green\" satellite project benefiting Israel's Elbit Systems",
+   "url": "https://electronicintifada.net/blogs/david-cronin/belgium-funds-green-satellite-project-benefiting-israels-elbit-systems",
+   "kaynakAd": "The Electronic Intifada",
+   "tarih": "2026-11-19T08:21:11.000Z"
   }
  ]
 }
