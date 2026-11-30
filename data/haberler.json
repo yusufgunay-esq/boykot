@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-11-29T20:37:26.371Z",
+ "guncelleme": "2026-11-30T08:32:51.426Z",
  "kaynaklar": [
   {
    "ad": "BDS Movement",
@@ -15,20 +15,5 @@
    "url": "https://www.aljazeera.com/xml/rss/all.xml"
   }
  ],
- "haberler": [
-  {
-   "sirketId": "meta",
-   "baslik": "Why is India’s main opposition party protesting against Meta?",
-   "url": "https://aljazeera.com/news/2026/11/29/why-is-indias-main-opposition-party-protesting-against-meta?traffic_source=rss",
-   "kaynakAd": "Al Jazeera",
-   "tarih": "2026-11-29T15:45:59.000Z"
-  },
-  {
-   "sirketId": "airbnb",
-   "baslik": "Dakhla: The Western Sahara city Morocco wants to turn into a tourism powerhouse",
-   "url": "https://middleeasteye.net/news/dakhla-western-sahara-city-morocco-wants-turn-tourism-powerhouse",
-   "kaynakAd": "Middle East Eye",
-   "tarih": "2026-11-29T09:47:34.000Z"
-  }
- ]
+ "haberler": []
 }
