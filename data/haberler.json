@@ -1,11 +1,7 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-01T02:18:43.610Z",
+ "guncelleme": "2026-12-02T02:45:42.960Z",
  "kaynaklar": [
-  {
-   "ad": "GDELT DOC 2.0",
-   "url": "https://api.gdeltproject.org/"
-  },
   {
    "ad": "BDS Movement",
    "url": "https://bdsmovement.net/rss.xml"
@@ -21,11 +17,32 @@
  ],
  "haberler": [
   {
-   "sirketId": "microsoft",
-   "baslik": "Lana Nusseibeh advances in bid to lead UN, with UK and France dropping opposition",
-   "url": "https://middleeasteye.net/news/lana-nusseibeh-advances-bid-lead-un-uk-and-france-dropping-opposition",
+   "sirketId": "oracle",
+   "baslik": "Business leaders pay tribute to legendary investor Warren Buffett",
+   "url": "https://aljazeera.com/economy/2026/12/2/business-leaders-pay-tribute-to-legendary-investor-warren-buffett?traffic_source=rss",
+   "kaynakAd": "Al Jazeera",
+   "tarih": "2026-12-02T02:30:39.000Z"
+  },
+  {
+   "sirketId": "rheinmetall",
+   "baslik": "Trump greenlights F-35 jets to Turkey after it agrees to give up S-400",
+   "url": "https://middleeasteye.net/live-blog/live-blog-update/trump-greenlights-f-35-jets-turkey-after-it-agrees-give-s-400",
    "kaynakAd": "Middle East Eye",
-   "tarih": "2026-11-30T22:39:09.000Z"
+   "tarih": "2026-12-01T22:52:04.000Z"
+  },
+  {
+   "sirketId": "orange",
+   "baslik": "South Africa approved deal with Israeli oil firm that bankrolls army charity",
+   "url": "https://middleeasteye.net/news/south-africa-approved-offshore-deal-israeli-firm-bankrolls-army-charity",
+   "kaynakAd": "Middle East Eye",
+   "tarih": "2026-12-01T21:02:00.000Z"
+  },
+  {
+   "sirketId": "amazon",
+   "baslik": "Staunch Israel ally Chuck Schumer retains control of Senate Democrats",
+   "url": "https://middleeasteye.net/live-blog/live-blog-update/staunch-israel-ally-chuck-schumer-retains-control-senate-democrats",
+   "kaynakAd": "Middle East Eye",
+   "tarih": "2026-12-01T19:42:54.000Z"
   }
  ]
 }
