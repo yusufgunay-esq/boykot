@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-04T07:58:57.935Z",
+ "guncelleme": "2026-12-04T20:55:24.157Z",
  "kaynaklar": [
   {
    "ad": "BDS Movement",
@@ -15,20 +15,5 @@
    "url": "https://www.aljazeera.com/xml/rss/all.xml"
   }
  ],
- "haberler": [
-  {
-   "sirketId": "shell",
-   "baslik": "Morning update",
-   "url": "https://middleeasteye.net/live-blog/live-blog-update/morning-update-688",
-   "kaynakAd": "Middle East Eye",
-   "tarih": "2026-12-04T07:55:09.000Z"
-  },
-  {
-   "sirketId": "shell",
-   "baslik": "Yemeni woman killed by mortar shrapnel as government forces hit Houthi positions",
-   "url": "https://middleeasteye.net/live-blog/live-blog-update/yemeni-woman-killed-mortar-shrapnel-government-forces-hit-houthi",
-   "kaynakAd": "Middle East Eye",
-   "tarih": "2026-12-04T07:23:43.000Z"
-  }
- ]
+ "haberler": []
 }
