@@ -1,10 +1,14 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-05T07:54:47.122Z",
+ "guncelleme": "2026-12-05T20:35:31.424Z",
  "kaynaklar": [
   {
    "ad": "BDS Movement",
    "url": "https://bdsmovement.net/rss.xml"
+  },
+  {
+   "ad": "The Electronic Intifada",
+   "url": "https://electronicintifada.net/rss.xml"
   },
   {
    "ad": "Middle East Eye",
@@ -15,5 +19,48 @@
    "url": "https://www.aljazeera.com/xml/rss/all.xml"
   }
  ],
- "haberler": []
+ "haberler": [
+  {
+   "sirketId": "meta",
+   "baslik": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
+   "url": "https://aljazeera.com/video/newsfeed/2026/12/5/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban-2?traffic_source=rss",
+   "kaynakAd": "Al Jazeera",
+   "tarih": "2026-12-05T19:40:40.000Z"
+  },
+  {
+   "sirketId": "adama",
+   "baslik": "Polls close in The Gambia as Adama Barrow seeks third term",
+   "url": "https://aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
+   "kaynakAd": "Al Jazeera",
+   "tarih": "2026-12-05T17:04:52.000Z"
+  },
+  {
+   "sirketId": "yes",
+   "baslik": "Araghchi: We don't care who is running Israel",
+   "url": "https://middleeasteye.net/live-blog/live-blog-update/araghchi-we-dont-care-who-running-israel",
+   "kaynakAd": "Middle East Eye",
+   "tarih": "2026-12-05T15:04:06.000Z"
+  },
+  {
+   "sirketId": "yes",
+   "baslik": "In an AI era, the future may depend on our ability to remain authentically human",
+   "url": "https://middleeasteye.net/opinion/ai-era-future-may-depend-our-ability-remain-authentically-human",
+   "kaynakAd": "Middle East Eye",
+   "tarih": "2026-12-05T10:55:15.000Z"
+  },
+  {
+   "sirketId": "meta",
+   "baslik": "‘Bombs and gifts’: The Israeli drones turning Gaza’s desperation into a weapon",
+   "url": "https://middleeasteye.net/news/bombs-and-gifts-israeli-drones-turning-gazas-desperation-weapon",
+   "kaynakAd": "Middle East Eye",
+   "tarih": "2026-12-05T09:32:43.000Z"
+  },
+  {
+   "sirketId": "elbit",
+   "baslik": "Belgium funds \"green\" satellite project benefiting Israel's Elbit Systems",
+   "url": "https://electronicintifada.net/blogs/david-cronin/belgium-funds-green-satellite-project-benefiting-israels-elbit-systems",
+   "kaynakAd": "The Electronic Intifada",
+   "tarih": "2026-11-19T08:21:11.000Z"
+  }
+ ]
 }
