@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-06T07:41:28.565Z",
+ "guncelleme": "2026-12-06T20:37:16.996Z",
  "kaynaklar": [
   {
    "ad": "BDS Movement",
@@ -15,20 +15,5 @@
    "url": "https://www.aljazeera.com/xml/rss/all.xml"
   }
  ],
- "haberler": [
-  {
-   "sirketId": "vanguard",
-   "baslik": "IRGC says five tankers using 'unauthorised route' catch fire in Hormuz",
-   "url": "https://middleeasteye.net/live-blog/live-blog-update/irgc-says-five-tankers-using-unauthorised-route-catch-fire-hormuz",
-   "kaynakAd": "Middle East Eye",
-   "tarih": "2026-12-06T00:01:16.000Z"
-  },
-  {
-   "sirketId": "google",
-   "baslik": "How Google Maps is failing Palestinians",
-   "url": "https://aljazeera.com/video/newsfeed/2026/12/5/how-google-maps-is-failing-palestinians?traffic_source=rss",
-   "kaynakAd": "Al Jazeera",
-   "tarih": "2026-12-05T22:38:26.000Z"
-  }
- ]
+ "haberler": []
 }
