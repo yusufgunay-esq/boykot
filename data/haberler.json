@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-07T08:22:22.822Z",
+ "guncelleme": "2026-12-08T02:08:34.548Z",
  "kaynaklar": [
   {
    "ad": "BDS Movement",
@@ -15,13 +15,5 @@
    "url": "https://www.aljazeera.com/xml/rss/all.xml"
   }
  ],
- "haberler": [
-  {
-   "sirketId": "adama",
-   "baslik": "Gambia’s Barrow wins third term despite broken term-limit pledge",
-   "url": "https://aljazeera.com/video/newsfeed/2026/12/7/gambias-barrow-wins-third-term-despite-broken-term-limit-pledge?traffic_source=rss",
-   "kaynakAd": "Al Jazeera",
-   "tarih": "2026-12-07T07:09:40.000Z"
-  }
- ]
+ "haberler": []
 }
