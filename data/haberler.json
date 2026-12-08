@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-08T02:08:34.548Z",
+ "guncelleme": "2026-12-08T18:37:17.610Z",
  "kaynaklar": [
   {
    "ad": "BDS Movement",
@@ -15,5 +15,13 @@
    "url": "https://www.aljazeera.com/xml/rss/all.xml"
   }
  ],
- "haberler": []
+ "haberler": [
+  {
+   "sirketId": "carmel",
+   "baslik": "From Naples to Gaza: How Palestine is mobilising Italy's Catholic Church",
+   "url": "https://middleeasteye.net/news/naples-gaza-how-palestine-mobilising-italys-catholic-church",
+   "kaynakAd": "Middle East Eye",
+   "tarih": "2026-12-08T12:25:38.000Z"
+  }
+ ]
 }
