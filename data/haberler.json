@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-08T18:37:17.610Z",
+ "guncelleme": "2026-12-09T11:32:51.157Z",
  "kaynaklar": [
   {
    "ad": "BDS Movement",
@@ -17,11 +17,18 @@
  ],
  "haberler": [
   {
-   "sirketId": "carmel",
-   "baslik": "From Naples to Gaza: How Palestine is mobilising Italy's Catholic Church",
-   "url": "https://middleeasteye.net/news/naples-gaza-how-palestine-mobilising-italys-catholic-church",
+   "sirketId": "microsoft",
+   "baslik": "What is neuralese, the AI ‘language’ Microsoft is warning about?",
+   "url": "https://aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss",
+   "kaynakAd": "Al Jazeera",
+   "tarih": "2026-12-09T09:33:43.000Z"
+  },
+  {
+   "sirketId": "ford",
+   "baslik": "US Navy reports 14 members died by suicide since war against Iran began",
+   "url": "https://middleeasteye.net/news/us-navy-reports-14-members-died-suicide-war-against-iran-began",
    "kaynakAd": "Middle East Eye",
-   "tarih": "2026-12-08T12:25:38.000Z"
+   "tarih": "2026-12-08T22:58:09.000Z"
   }
  ]
 }
