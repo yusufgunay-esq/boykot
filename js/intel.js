@@ -1,6 +1,6 @@
 /* intel.js — sağ istihbarat panelleri, varlık dosyası, genel özet, kılavuz çizgileri ve seçim. */
 
-import { t, L, B, sayiTR, durumAd, katAd, listeAd, ulkeAd, yerAdi } from './i18n.js';
+import { t, tCok, L, B, sayiTR, durumAd, katAd, listeAd, ulkeAd, yerAdi } from './i18n.js';
 import { DURUM, renk, alanAdi, km, tarihYil, simdiYil, utcDamga, esc } from './veri.js';
 import { olaylar, olayHtml } from './zaman.js';
 import { Ses } from './ses.js';
@@ -41,11 +41,12 @@ export function genelCiz() {
   const top = D.SIRKETLER.length, sn = D.SIRKETLER.filter(s => s.durum === 'sonuc').length;
   const olayT = D.SIRKETLER.reduce((a, s) => a + s.zaman.length, 0);
   const kaynakT = D.SIRKETLER.reduce((a, s) => a + s.kaynak.length, 0);
+  const markaT = D.SIRKETLER.reduce((a, s) => a + s.markalar.length, 0);
   const kpi = [
     [t('varliklar'), top, yillar.map(y => D.SIRKETLER.filter(s => ilkYil(s) <= y).length)],
-    [t('marka'), D.SIRKETLER.reduce((a, s) => a + s.markalar.length, 0), yillar.map(y => D.SIRKETLER.filter(s => ilkYil(s) <= y).reduce((a, s) => a + s.markalar.length, 0))],
-    [t('kaynak'), kaynakT, yillar.map(y => D.SIRKETLER.reduce((a, s) => a + s.kaynak.filter(k => +k[2] <= y).length, 0))],
-    [t('olaySay'), olayT, yillar.map(y => D.SIRKETLER.reduce((a, s) => a + s.zaman.filter(z => +z[0].slice(0, 4) <= y).length, 0))]
+    [tCok('marka', 'markaCok', markaT), markaT, yillar.map(y => D.SIRKETLER.filter(s => ilkYil(s) <= y).reduce((a, s) => a + s.markalar.length, 0))],
+    [tCok('kaynak', 'kaynakCok', kaynakT), kaynakT, yillar.map(y => D.SIRKETLER.reduce((a, s) => a + s.kaynak.filter(k => +k[2] <= y).length, 0))],
+    [tCok('olaySay', 'olaySayCok', olayT), olayT, yillar.map(y => D.SIRKETLER.reduce((a, s) => a + s.zaman.filter(z => +z[0].slice(0, 4) <= y).length, 0))]
   ];
   const kats = D.kategoriListesi().map(k => [k, D.SIRKETLER.filter(s => s.kategori === k)]).sort((a, b) => b[1].length - a[1].length);
   const enc = Math.max(...kats.map(x => x[1].length), 1);
@@ -55,7 +56,7 @@ export function genelCiz() {
   const panel = document.getElementById('panel');
   if (!panel) return;
   panel.innerHTML = `
-   <div class="sinif"><span><b>●</b> ${t('acikKaynak')}</span><span>${t('kaynak')} ${sayiTR(kaynakT)}</span></div>
+   <div class="sinif"><span><b>●</b> ${t('acikKaynak')}</span><span>${tCok('kaynak', 'kaynakCok', kaynakT)} ${sayiTR(kaynakT)}</span></div>
    <div class="p-bas yalin"><div><h2>${t('kureselOzet')}</h2><div class="alt-b">${t('genelDurum')} · 2016–2026</div></div></div>
    <div class="kpi">${kpi.map(([a, n, d]) => `<div><span class="e">${a}</span><b>${sayiTR(n)}</b>${cizgiSvg(d)}</div>`).join('')}</div>
    <div class="bolum"><div class="blok-bas"><span class="bas">${t('etki')}</span><span class="say">${top}</span></div>
@@ -98,7 +99,7 @@ export function dosyaCiz(s, animasyon = true) {
   const san = (x, g) => animasyon ? `<span class="sansur" style="--g:${g}s">${x}</span>` : x;
   const b0 = s.bag && s.bag[0];
   const hb = olaylar().filter(o => o.id === s.id && o.tur === 'haber');
-  const veri = [[t('kaynak'), s.kaynak.length], [t('olaySay'), s.zaman.length], [t('marka'), s.markalar.length]];
+  const veri = [[tCok('kaynak', 'kaynakCok', s.kaynak.length), s.kaynak.length], [tCok('olaySay', 'olaySayCok', s.zaman.length), s.zaman.length], [tCok('marka', 'markaCok', s.markalar.length), s.markalar.length]];
   if (b0) veri.unshift([t('mesafe'), sayiTR(km(s, b0)) + ' km']);
   const rozet = (s.liste || []).map(l => `<span class="etk">${listeAd(l)}</span>`).join('');
   document.body.classList.add('secim');

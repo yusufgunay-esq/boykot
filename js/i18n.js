@@ -39,6 +39,14 @@ export function t(k, v = {}) {
 /* Veri alanı: [tr,en,es,zh] ya da düz metin */
 export const L = x => Array.isArray(x) ? (x[di()] || x[0]) : x;
 
+/* Sayıyla birlikte kullanılan etiket: Türkçe ve Çince'de sayı tekille okunur,
+   İngilizce ve İspanyolca'da 1'den farklı değerde çoğul gerekir.
+   tek/cok: tekil ve çoğul anahtarlar; n: sayının kendisi (etiket başlıksa sayı yine de verilir). */
+export function tCok(tek, cok, n) {
+  const tekDil = dil === 'tr' || dil === 'zh';
+  return t(tekDil || Number(n) === 1 ? tek : cok);
+}
+
 export const B = s => String(s).toLocaleUpperCase(dil === 'zh' ? 'en' : dil);
 
 export const sayiTR = n => Number(n).toLocaleString({ tr: 'tr-TR', en: 'en-US', es: 'es-ES', zh: 'zh-CN' }[dil]);

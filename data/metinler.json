@@ -428,10 +428,10 @@
    "Q"
   ],
   "sonucCumle": [
-   "{t} kampanyadan {n} tanesi sonuç aldı.",
-   "{n} of {t} campaigns achieved results.",
-   "{n} de {t} campañas lograron resultados.",
-   "{t} 项运动中有 {n} 项取得成效。"
+   "{t} varlıktan {n} tanesi sonuç aldı.",
+   "{n} of {t} entities achieved results.",
+   "{n} de {t} entidades lograron resultados.",
+   "{t} 个实体中有 {n} 个取得成效。"
   ],
   "acikKaynak": [
    "AÇIK KAYNAK",
@@ -450,6 +450,12 @@
    "No entity matches this filter. Reset the filter or try another name.",
    "Ninguna entidad coincide con este filtro. Restablece el filtro o prueba otro nombre.",
    "没有符合此筛选条件的实体。请重置筛选或尝试其他名称。"
+  ],
+  "dahaFazla": [
+   "+ {n} varlık daha göster",
+   "+ {n} more entities",
+   "+ {n} entidades más",
+   "+ 显示另外 {n} 个实体"
   ],
   "genelDurum": [
    "Genel durum",
@@ -798,6 +804,24 @@
    "{ad}, {sehir}. {neden}",
    "{ad}, {sehir}. {neden}",
    "{ad}，{sehir}。{neden}"
+  ],
+  "markaCok": [
+   "Marka",
+   "Brands",
+   "Marcas",
+   "品牌"
+  ],
+  "kaynakCok": [
+   "Kaynak",
+   "Sources",
+   "Fuentes",
+   "来源"
+  ],
+  "olaySayCok": [
+   "Olay",
+   "Events",
+   "Eventos",
+   "事件"
   ]
  },
  "durumAd": {
@@ -808,8 +832,8 @@
    "BDS目标"
   ],
   "baski": [
-   "Baskı kamp.",
-   "Pressure camp.",
+   "Baskı kampanyası",
+   "Pressure campaign",
    "Campaña de presión",
    "施压运动"
   ],

@@ -105,6 +105,9 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;bac
 .mono-k{font-family:var(--mono);font-size:10px;color:var(--sonuk);align-self:start;padding-top:2px;letter-spacing:.04em}
 .mono-k.buyuk{width:46px;height:46px;border-radius:var(--r2);font-size:15px}
 .liste .bos{padding:12px 8px;color:var(--ikincil);font-size:12px}
+.liste .daha{margin-top:8px}
+.liste .daha button{width:100%;min-height:40px;padding:0 10px;border:1px dashed var(--cizgi2);background:transparent;color:var(--ikincil);font-family:var(--mono);font-size:11.5px;letter-spacing:.03em;cursor:pointer}
+.liste .daha button:hover,.liste .daha button:focus-visible{color:var(--metin);border-color:var(--aksan)}
 
 /* Küre sahnesi */
 #sahne{position:fixed;top:var(--ust);left:var(--sol);right:var(--sag);bottom:var(--alt);z-index:1;overflow:hidden}
@@ -497,7 +500,7 @@ body.ag .iw.b{display:none}
 @media (max-width:1023px){
   html,body{overflow:auto;height:auto}
   body{display:flex;flex-direction:column}
-  .ust{position:sticky;order:0}#sahne{order:1}.dip{order:2}.sag{order:3}.sol{order:4}.alt{order:5}
+  .ust{position:sticky;order:0}#sahne{order:1}.sol{order:2}.sag{order:3}.alt{order:4}.dip{order:5}
   .ust{height:auto;flex-wrap:wrap;padding:0;gap:0}
   .katmanlar{display:none}
   #intel{position:static;order:1;display:grid;gap:8px;margin:8px 8px 0}
@@ -506,21 +509,25 @@ body.ag .iw.b{display:none}
   .iw-g{grid-template-columns:1fr}
   body.secim .sag{display:none}
   .k-sol-ust,.katmanlar{left:14px}
-  .logo{border-right:0;flex:1;height:44px}.logo .e,.komut{display:none}
+  .logo{border-right:0;flex:1;height:44px}.logo .e{display:none}
+  /* Arama telefonda birincil iş: başlığın kendi satırında, tam genişlikte kalır. */
+  .komut{order:4;flex:0 0 auto;width:calc(100% - 16px);max-width:none;height:44px;margin:0 8px 8px;border-radius:var(--r2)}
+  .komut .tus{display:none}
   .ikonlar{order:1;height:44px;gap:0;padding:0 4px}
   .sekmeler{order:2;flex:1;height:44px;margin:0;padding:0;gap:0;border:0;border-top:1px solid var(--cizgi);border-radius:0;background:none}
   .sekme{flex:1;height:100%;padding:0 8px;border-radius:0;justify-content:center}
   .sekme[aria-selected="true"]{background:none;box-shadow:inset 0 -2px var(--aksan)}
   .diller{order:3;height:44px;border-top:1px solid var(--cizgi);border-right:0;padding:0}
   .dil{min-width:40px}
-  #sahne{scroll-margin-top:88px}
+  #sahne,.sol{scroll-margin-top:148px}
   body.brifing{overflow:hidden;height:100vh}
   body.brifing .sol,body.brifing .sag,body.brifing .alt,body.brifing .dip{display:none}
-  body.brifing #sahne{height:calc(100vh - 88px)}
+  body.brifing #sahne{height:calc(100vh - 140px)}
   body.brifing .altyazi p{font-size:15px}
   body.brifing .hud{display:none}
   #filtreSifirla,#yasalAc{padding:12px 4px;margin:-12px -4px}
-  #sahne{position:relative;inset:auto;height:52vh}
+  /* Telefonda küre imzadır, araç değil: alçak tutulur ki filtreler ve liste hemen altında görünsün. */
+  #sahne{position:relative;inset:auto;height:clamp(260px,38vh,380px)}
   .sol,.sag,.alt,.dip{position:relative;inset:auto;width:auto;height:auto;overflow:visible}
   .sol,.sag,.alt{margin:8px 8px 0}
   .alt{margin-bottom:8px}
@@ -529,6 +536,8 @@ body.ag .iw.b{display:none}
   .alt{display:block}.zc{display:none}.gunluk ol{max-height:260px}
   .dip{padding:12px 16px;justify-content:flex-start;text-align:left;display:block}
   .hud.k-sag-ust,.hud.k-sag-alt,.hud.k-sol-alt{display:none}
+  /* Teknik künye (VIEW · ORTHOGRAPHIC / LAYERS) telefonda kürenin üstüne biniyor; sayımlar panellerde zaten var. */
+  .hud.k-sol-ust{display:none}
   body{font-size:15px}
   .ik,.dil,.br-kontrol button{min-width:44px;height:44px}
   .cip{height:36px;padding:0 12px}
