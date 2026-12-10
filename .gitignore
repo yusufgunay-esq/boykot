@@ -1,3 +1,7 @@
 node_modules/
 *.tmp
 .claude/
+_claude/
+_rea_*/
+_ekran/
+_demo/
