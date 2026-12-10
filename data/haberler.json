@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-10T03:12:03.563Z",
+ "guncelleme": "2026-12-10T22:54:48.896Z",
  "kaynaklar": [
   {
    "ad": "BDS Movement",
@@ -17,25 +17,25 @@
  ],
  "haberler": [
   {
-   "sirketId": "microsoft",
-   "baslik": "Campaigners urge Netherlands to investigate Microsoft hosting Israeli military app in Dutch data centres",
-   "url": "https://middleeasteye.net/live-blog/live-blog-update/campaigners-urge-netherlands-investigate-microsoft-hosting-israeli",
+   "sirketId": "meta",
+   "baslik": "More than 100 US mosques, Islamic schools targeted by bomb threats",
+   "url": "https://middleeasteye.net/news/more-50-us-mosques-islamic-schools-targeted-same-bomb-threat",
    "kaynakAd": "Middle East Eye",
-   "tarih": "2026-12-09T23:44:45.000Z"
+   "tarih": "2026-12-10T20:33:46.000Z"
   },
   {
-   "sirketId": "carrefour",
-   "baslik": "Haiti gang violence drives families from their homes in Carrefour",
-   "url": "https://aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss",
-   "kaynakAd": "Al Jazeera",
-   "tarih": "2026-12-09T22:10:12.000Z"
+   "sirketId": "yes",
+   "baslik": "Netanyahu is the master of the political comeback. Will this time be different?",
+   "url": "https://middleeasteye.net/news/netanyahu-master-political-comeback-will-time-be-different",
+   "kaynakAd": "Middle East Eye",
+   "tarih": "2026-12-10T20:23:34.000Z"
   },
   {
-   "sirketId": "oracle",
-   "baslik": "Trump’s cyber chief pick bought Oracle shares before announcing $7bn deal",
-   "url": "https://aljazeera.com/video/newsfeed/2026/12/9/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal-2?traffic_source=rss",
-   "kaynakAd": "Al Jazeera",
-   "tarih": "2026-12-09T21:00:51.000Z"
+   "sirketId": "amazon",
+   "baslik": "Saudi Arabia's $1 trillion US investment pledge clashes with war and liquidity crunch",
+   "url": "https://middleeasteye.net/news/saudi-arabia-1-trillion-us-investment-pledge-clashes-with-war-liquidity-crunch",
+   "kaynakAd": "Middle East Eye",
+   "tarih": "2026-12-10T18:42:17.000Z"
   }
  ]
 }
