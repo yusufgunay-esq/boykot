@@ -46,7 +46,19 @@ function barkodSor() {
 }
 
 /* ================= DİL ================= */
+/* Çince yazı tipi 4 ailenin en ağırı ve yalnız zh seçilince gerekir; Latin ziyaretçi onu indirmez. */
+let cinFontu = false;
+function cinFontuYukle() {
+  if (cinFontu) return;
+  cinFontu = true;
+  const l = document.createElement('link');
+  l.rel = 'stylesheet';
+  l.href = 'https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600&display=swap';
+  document.head.appendChild(l);
+}
+
 function dilUygula() {
+  if (dil === 'zh') cinFontuYukle();
   kok.lang = dil === 'zh' ? 'zh-CN' : dil;
   document.title = 'Boykot · ' + t('altBaslik');
   document.querySelectorAll('[data-t]').forEach(el => el.textContent = t(el.dataset.t));

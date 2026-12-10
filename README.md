@@ -6,11 +6,13 @@ Ekranda bir dünya küresi var. Şirketin merkezi ve faaliyet gösterdiği yerle
 
 Site: https://yusufgunay-esq.github.io/boykot/
 
-Yayındaki sayfa şimdilik tasarım prototipi; içindeki şirket kayıtları örnek amaçlı.
+Yayındaki site canlıdır: 243 şirket kaydı, her biri en az bir açılabilen kaynağa dayanır. Haber akışı altı saatte bir tazelenir; sayfa veri işi bittiğinde yeniden yayınlanır.
 
 ## Kayıtlar nasıl seçiliyor
 
-Bir şirketin listeye girmesi için açılabilen en az bir kaynak gerekiyor. Ana kaynak BDS hareketinin kendi yayımladığı listeler. Haberler için Reuters, AP, BBC, Al Jazeera ve Anadolu Ajansı'na bakılıyor.
+Bir şirketin listeye girmesi için açılabilen en az bir kaynak gerekiyor. Ana kaynak BDS hareketinin kendi yayımladığı listeler, UN OHCHR veritabanı ve ülke listeleri.
+
+Haberler iki koşulu birlikte sağlarsa akışa girer: şirketin adı başlıkta geçmeli ve haber boykot, ambargo, divestman, protesto ya da askeri tedarik çerçevesinde olmalı. Böylece "Microsoft servisleri toparlandı" gibi şirketle ilgili ama boykotla ilgisiz haberler elenir. Kaynaklar: boykot odaklı bir Google News araması, BDS Movement, The Electronic Intifada, Middle East Eye, Al Jazeera ve GDELT (hız sınırı verirse). Ayrıca bir şirkete yedi günde en çok iki haber düşer; aynı gelişme on kaynakta çıksa da günlüğü doldurmaz.
 
 Gerekçe yazılırken kaynağın söylediğinin ötesine geçilmiyor. "Şu şirket şunu yaptı" yerine "BDS'ye göre şu şirket şunu yaptı" gibi yazılıyor. Kaynağı açılmayan ya da doğrulanamayan kayıt siteye konmuyor.
 
@@ -30,10 +32,17 @@ Sonra tarayıcıda `http://localhost:8080` adresine gidin.
 
 ```
 index.html   site
+yasal.html   yasal uyarı
+404.html     bulunamayan sayfa
+og.png       paylaşım kartı (1200×630, tasarim/og.html'den üretilir)
+robots.txt   tarayıcı kuralları
+sitemap.xml  site haritası
 css/         renkler ve sayfa stili
-data/        site metinleri
-tasarim/     tek dosyalık tasarım prototipi
-araclar/     yardımcı betikler
+js/          küre, ağ, paneller, i18n
+data/        şirketler, haber akışı, arayüz metinleri
+test/        npm test (ağsız)
+tasarim/     tasarım prototipi ve paylaşım kartı
+araclar/     veri toplama ve ekran görüntüsü betikleri
 ```
 
 ## Yanlış bir kayıt görürseniz

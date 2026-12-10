@@ -153,6 +153,10 @@ export function agCiz() {
 
     const secD = sec ? sektor.dugumler.find(d => d.s.id === sec.id) : null;
     if (secD) svg += `<line class="ag-sec-cizgi" x1="${sektor.hub.x}" y1="${sektor.hub.y}" x2="${secD.x}" y2="${secD.y}" style="stroke:${r}"/>`;
+    /* Merkezden her varlığa ince bağ: halkanın içi boş kalmasın, ilişki okunsun (tek yol, 243 çizgi). */
+    if (sektor.dugumler.length) {
+      svg += `<path class="ag-tel" d="${sektor.dugumler.map(d => `M${sektor.hub.x},${sektor.hub.y}L${d.x},${d.y}`).join('')}"/>`;
+    }
 
     for (const d of sektor.dugumler) {
       const s = d.s, sag = Math.cos(d.a) >= 0, seciliD = !!sec && sec.id === s.id;

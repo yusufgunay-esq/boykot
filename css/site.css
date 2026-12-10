@@ -105,6 +105,13 @@ body::after{content:"";position:fixed;inset:0;z-index:90;pointer-events:none;bac
 .mono-k{font-family:var(--mono);font-size:10px;color:var(--sonuk);align-self:start;padding-top:2px;letter-spacing:.04em}
 .mono-k.buyuk{width:46px;height:46px;border-radius:var(--r2);font-size:15px}
 .liste .bos{padding:12px 8px;color:var(--ikincil);font-size:12px}
+/* Görsel olarak gizli ama ekran okuyucuya açık başlık (sayfanın tek h1'i). */
+.gizli{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+/* JavaScript kapalıyken okunan özet: küre çizilemez, metin okunur. */
+.js-yok{max-width:720px;margin:88px auto 32px;padding:0 16px;font-size:14px;line-height:1.65;color:var(--ikincil)}
+.js-yok p+p{margin-top:10px}
+.js-yok b{color:var(--metin)}
+.js-yok a{color:var(--metin);text-decoration:underline}
 .liste .daha{margin-top:8px}
 .liste .daha button{width:100%;min-height:40px;padding:0 10px;border:1px dashed var(--cizgi2);background:transparent;color:var(--ikincil);font-family:var(--mono);font-size:11.5px;letter-spacing:.03em;cursor:pointer}
 .liste .daha button:hover,.liste .daha button:focus-visible{color:var(--metin);border-color:var(--aksan)}
@@ -174,6 +181,8 @@ body.brifing .koor{opacity:0}
 #ag.dar .ag-hub-g:hover .ag-hub-et,#ag.dar.ag-secim .ag-sektor.aktif .ag-hub-et{display:block}
 .ag-dugum{cursor:pointer}
 .ag-tik{fill:transparent}
+.ag-tel{stroke:var(--cizgi2);stroke-width:.5;opacity:.22;fill:none}
+.ag-sektor.aktif .ag-tel{stroke:var(--r,var(--cizgi2));opacity:.35}
 .ag-nokta{stroke:var(--zemin);stroke-width:.6}
 .ag-dugum:hover .ag-tik{fill:color-mix(in srgb,var(--metin) 9%,transparent)}
 .ag-dugum:hover .ag-nokta,.ag-dugum.sec .ag-nokta{stroke:var(--metin);stroke-width:1}
@@ -234,6 +243,7 @@ body.brifing .koor{opacity:0}
 .bolum{padding:12px;border-bottom:1px solid var(--cizgi)}
 .etki{display:grid;grid-template-columns:80px minmax(0,1fr);gap:12px;align-items:center}
 .etki svg{width:80px;height:80px;display:block}
+.isi-not{font-size:10px;line-height:1.45;color:var(--sonuk);margin-top:6px;max-width:34ch}
 .etki-c{font-size:12px;line-height:1.5;margin-bottom:8px}
 .etki-c b{font-family:var(--mono);font-weight:500}
 .oran{width:100%;border-collapse:collapse;font-size:11.5px;color:var(--ikincil)}

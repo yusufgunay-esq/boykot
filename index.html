@@ -5,38 +5,63 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Boykot · Küresel gözlem</title>
 <meta name="description" content="Bilinçli tüketim için açık kaynaklı boykot rehberi: küre üzerinde şirket dosyaları, doğrulanmış kaynaklar ve altı saatte bir güncellenen haber akışı.">
+<meta name="robots" content="index,follow">
 <link rel="canonical" href="https://yusufgunay-esq.github.io/boykot/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23070908'/%3E%3Cpath d='M32 10l22 22-22 22-22-22z' fill='%23d9ded7'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#070908">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Boykot">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:title" content="Boykot · Küresel gözlem">
+<meta property="og:description" content="Hangi şirket, neden boykot ediliyor, bunu kim söylüyor? Küre üzerinde 243 şirket dosyası, her iddia açılabilen kaynağıyla.">
+<meta property="og:url" content="https://yusufgunay-esq.github.io/boykot/">
+<meta property="og:image" content="https://yusufgunay-esq.github.io/boykot/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Boykot · koyu konsol zemini, küre ve şirket sayıları">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Boykot · Küresel gözlem">
+<meta name="twitter:description" content="Hangi şirket, neden boykot ediliyor, bunu kim söylüyor? Her iddia kaynağıyla.">
+<meta name="twitter:image" content="https://yusufgunay-esq.github.io/boykot/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Boykot","alternateName":"Boykot · Küresel gözlem","url":"https://yusufgunay-esq.github.io/boykot/","description":"Açık kaynaklı boykot rehberi: küre üzerinde şirket dosyaları, olayların tarih sırası ve açılabilen kaynaklar.","inLanguage":["tr","en","es","zh"],"publisher":{"@type":"Person","name":"Yusuf Günay","url":"https://github.com/yusufgunay-esq"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/tokens.css">
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
 
+<h1 class="gizli">Boykot · Küresel gözlem: hangi şirket, neden boykot ediliyor, bunu kim söylüyor</h1>
+<noscript>
+  <div class="js-yok">
+    <p><b>Boykot</b> açık kaynaklı bir boykot rehberidir: 243 şirket kaydı, her kaydın gerekçesi, olayların tarih sırası ve açılabilen kaynakları. Site küre üzerinde çalıştığı için JavaScript gerekiyor.</p>
+    <p>Kayıtların nasıl seçildiği <a href="yasal.html">yasal uyarı</a> sayfasında anlatılır; ham veri <a href="data/sirketler.json">data/sirketler.json</a> dosyasında durur.</p>
+  </div>
+</noscript>
 
 <header class="ust">
   <div class="logo"><span class="isaret" aria-hidden="true"></span><b>BOYKOT</b><span class="e" data-t="altBaslik"></span><span class="e surum">v0.6</span></div>
   <label class="komut"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="ara" type="search" data-t-placeholder="ara" data-t-aria-label="ara" autocomplete="off"><span class="tus">/</span></label>
   <div class="sekmeler" role="tablist">
-    <button class="sekme" role="tab" aria-selected="true" data-gorunum="kure" data-t="kure"></button>
-    <button class="sekme" role="tab" aria-selected="false" data-gorunum="ag" data-t="ag"></button>
-    <button class="sekme" id="brifingAc" data-t="brifing"></button>
+    <button class="sekme" role="tab" aria-selected="true" data-gorunum="kure" data-t="kure" aria-label="Küre görünümü">KÜRE</button>
+    <button class="sekme" role="tab" aria-selected="false" data-gorunum="ag" data-t="ag" aria-label="Ağ görünümü">AĞ</button>
+    <button class="sekme" id="brifingAc" data-t="brifing" aria-label="Brifing">▶ BRİFİNG</button>
   </div>
   <div class="durum-blok"><span class="canli" data-t="cevrimici"></span><span id="saat">--:--:-- UTC</span></div>
   <div class="diller" role="group" aria-label="Dil / Language">
     <button class="dil" data-dil="tr" lang="tr">TR</button><button class="dil" data-dil="en" lang="en">EN</button><button class="dil" data-dil="es" lang="es">ES</button><button class="dil" data-dil="zh" lang="zh">中文</button>
   </div>
   <div class="ikonlar">
-    <button class="ik" id="sesDugme" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="dalga" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" style="display:none"/><path class="sessiz" d="m17 9 5 6M22 9l-5 6"/></svg></button>
-    <button class="ik" id="barkodAc" data-t-title="barkod" data-t-aria-label="barkod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7V5h3M17 5h3v2M4 17v2h3M17 19h3v-2M8 9v6M11 9v6M14 9v6M17 9v6"/></svg></button>
-    <button class="ik" id="yontemAc" data-t-title="yontem" data-t-aria-label="yontem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></button>
+    <button class="ik" id="sesDugme" aria-pressed="false" aria-label="Sesi aç"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="dalga" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" style="display:none"/><path class="sessiz" d="m17 9 5 6M22 9l-5 6"/></svg></button>
+    <button class="ik" id="barkodAc" data-t-title="barkod" data-t-aria-label="barkod" aria-label="Barkod sorgula" title="Barkod"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7V5h3M17 5h3v2M4 17v2h3M17 19h3v-2M8 9v6M11 9v6M14 9v6M17 9v6"/></svg></button>
+    <button class="ik" id="yontemAc" data-t-title="yontem" data-t-aria-label="yontem" aria-label="Yöntem" title="Yöntem"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg></button>
   </div>
 </header>
 
 <aside class="sol">
   <div class="blok">
-    <div class="blok-bas"><span class="bas" data-t="durumFiltre"></span><button class="bag-dugme" id="filtreSifirla" data-t="sifirla"></button></div>
+    <div class="blok-bas"><span class="bas" data-t="durumFiltre"></span><button class="bag-dugme" id="filtreSifirla" data-t="sifirla">Sıfırla</button></div>
     <div class="durumlar" id="durumlar"></div>
     <div class="ciplar" id="kategoriler" style="margin-top:10px"></div>
     <div class="blok-bas" style="margin-top:12px"><span class="bas" data-t="kaynakListe"></span></div>
@@ -65,13 +90,13 @@
   <div class="nisan" id="nisan"><i></i><div class="nisan-etiket" id="nisanEtiket"></div></div>
 </main>
 <div id="intel"></div>
-<div class="dip"><span class="dip-sol"><span data-t="sorumluluk"></span><a href="yasal.html" id="yasalAc" data-t="yasal"></a></span><span class="kunye" data-t="kunye"></span></div>
+<div class="dip"><span class="dip-sol"><span data-t="sorumluluk"></span><a href="yasal.html" id="yasalAc" data-t="yasal">Yasal uyarı</a></span><span class="kunye" data-t="kunye"></span></div>
 
 <aside class="sag" id="panel" aria-live="polite"></aside>
 
 <section class="alt">
   <div class="zc">
-    <div class="blok-bas"><span class="bas"><span data-t="zamanCizelgesi"></span> <span class="m" style="color:var(--sonuk);font-weight:400;font-size:11px">2016–2026</span></span><span style="display:flex;gap:8px;align-items:center"><span class="pencere" id="pencere" role="group"><button data-y="2016" aria-pressed="true" data-t="tumu"></button><button data-y="2022" aria-pressed="false">5Y</button><button data-y="2024" aria-pressed="false">3Y</button><button data-y="2026" aria-pressed="false">1Y</button></span><span class="say" id="zcSay"></span></span></div>
+    <div class="blok-bas"><span class="bas"><span data-t="zamanCizelgesi"></span> <span class="m" style="color:var(--sonuk);font-weight:400;font-size:11px">2016-2026</span></span><span style="display:flex;gap:8px;align-items:center"><span class="pencere" id="pencere" role="group"><button data-y="2016" aria-pressed="true" data-t="tumu">TÜMÜ</button><button data-y="2022" aria-pressed="false">5Y</button><button data-y="2024" aria-pressed="false">3Y</button><button data-y="2026" aria-pressed="false">1Y</button></span><span class="say" id="zcSay"></span></span></div>
     <svg id="zc" role="img"></svg>
   </div>
   <div class="gunluk">
@@ -84,7 +109,7 @@
 <div class="serit u" aria-hidden="true"></div><div class="serit a" aria-hidden="true"></div>
 <div class="br-ust" id="brUst"></div>
 <div class="altyazi" aria-live="polite"><div class="kim" id="brKim"></div><p id="brMetin"></p></div>
-<div class="br-kontrol"><button id="brGeri" data-t-aria-label="brGeri"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M8 2 4 6l4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><button id="brDur" data-t-aria-label="brDur"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 2v8M8.5 2v8" stroke="currentColor" stroke-width="1.6"/></svg></button><button id="brIleri" data-t-aria-label="brIleri"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m4 2 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><button id="brCik" data-t="cik"></button></div>
+<div class="br-kontrol"><button id="brGeri" data-t-aria-label="brGeri" aria-label="Önceki adım"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M8 2 4 6l4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><button id="brDur" data-t-aria-label="brDur" aria-label="Duraklat"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3.5 2v8M8.5 2v8" stroke="currentColor" stroke-width="1.6"/></svg></button><button id="brIleri" data-t-aria-label="brIleri" aria-label="Sonraki adım"><svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m4 2 4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></button><button id="brCik" data-t="cik">ÇIK · ESC</button></div>
 <div class="giris" id="giris" aria-hidden="true">
   <div class="g-serit"><span data-t="osint"></span><span id="gDosya"></span></div>
   <div class="g-govde">
@@ -93,8 +118,8 @@
     <h2 class="g-baslik" id="gBaslik">BOYKOT</h2>
     <div class="g-meta"><span id="gTarih"></span><span id="gDamga"></span></div>
     <div class="g-redaksiyon" aria-hidden="true"><span style="width:34%"></span><span style="width:18%"></span><span style="width:26%"></span></div>
-    <button class="g-dugme" id="gBasla" data-t="girisDugme"></button>
-    <button class="g-atla" id="gAtla" data-t="atla"></button>
+    <button class="g-dugme" id="gBasla" data-t="girisDugme">GİRİŞ · ENTER</button>
+    <button class="g-atla" id="gAtla" data-t="atla">Atla</button>
     <div class="g-satirlar" id="gSatirlar"><div class="satir" id="g1"></div><div class="satir" id="g2"></div><div class="satir" id="g3"></div></div>
   </div>
 </div>
@@ -105,8 +130,8 @@
     <div class="g-etiket" data-t="gorevDosyasi"></div>
     <div class="g-meta"><span id="aTarih"></span><span id="aDamga"></span></div>
     <div class="g-satirlar" id="aSatirlar"><div class="satir" id="a1"></div><div class="satir" id="a2"></div><div class="satir k" id="a3"></div></div>
-    <button class="g-dugme" id="aBasla" data-t="girisDugme"></button>
-    <button class="g-atla" id="aAtla" data-t="atla"></button>
+    <button class="g-dugme" id="aBasla" data-t="girisDugme">GİRİŞ · ENTER</button>
+    <button class="g-atla" id="aAtla" data-t="atla">Atla</button>
   </div>
   <div class="g-tarama" aria-hidden="true"></div>
 </div>
@@ -116,7 +141,7 @@
     <div class="blok-bas"><span class="e" id="bkB" data-t="barkod"></span><button class="kapat" data-kapat aria-label="×">×</button></div>
     <div class="ic">
       <p data-t="barkodAciklama"></p>
-      <div class="barkod-satir"><input id="barkod" inputmode="numeric" maxlength="13" placeholder="7290000000000" data-t-aria-label="barkod"><button class="dugme" id="barkodSor" data-t="sorgula"></button></div>
+      <div class="barkod-satir"><input id="barkod" inputmode="numeric" maxlength="13" placeholder="7290000000000" data-t-aria-label="barkod"><button class="dugme" id="barkodSor" data-t="sorgula">SORGULA</button></div>
       <div class="sonuc" id="barkodSonuc"></div>
     </div>
   </div>

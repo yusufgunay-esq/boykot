@@ -34,7 +34,7 @@ function isiCiz() {
     for (const y of yillar) { const n = say[y + '-' + q] || 0; h += `<i${n ? ` style="background:color-mix(in srgb,var(--metin) ${Math.round(25 + 60 * n / mx)}%,var(--cizgi))"` : ''} title="${y} ${t('ceyrek')}${q + 1} · ${n}"></i>`; }
   }
   h += '<span></span>' + yillar.map(y => `<span class="yl">${String(y).slice(2)}</span>`).join('');
-  return `<div class="isi" role="img" aria-label="${t('etkinlik')}">${h}</div>`;
+  return `<div class="isi" role="img" aria-label="${t('etkinlik')}">${h}</div><p class="isi-not">${t('isiNot')}</p>`;
 }
 
 export function genelCiz() {

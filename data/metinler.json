@@ -415,6 +415,12 @@
    "Densidad de actividad",
    "活动密度"
   ],
+  "isiNot": [
+   "Her hücre bir çeyrek; koyulaştıkça olay sayısı artar.",
+   "One cell per quarter; darker means more events.",
+   "Una celda por trimestre; cuanto más oscuro, más eventos.",
+   "每格代表一个季度；颜色越深，事件越多。"
+  ],
   "etki": [
    "Etki",
    "Impact",
