@@ -6,6 +6,11 @@ name: Sayfayı yayınla
 on:
   push:
     branches: [main]
+  # Bot commit'leri push tetiklemesi başlatmaz (GitHub, GITHUB_TOKEN ile yapılan
+  # push'tan workflow açmaz). Veri işi bittiğinde yayını bunun tamamlanma olayı başlatır.
+  workflow_run:
+    workflows: ["Veri güncelle"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -20,12 +25,18 @@ concurrency:
 jobs:
   yayinla:
     runs-on: ubuntu-latest
+    # Veri işi başarısız olduysa o koşunun verisi yayınlanmaz.
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     environment:
       name: github-pages
       url: ${{ steps.dagit.outputs.page_url }}
     steps:
       - name: Depoyu al
         uses: actions/checkout@v4
+        with:
+          # workflow_run olayında varsayılan commit, veri işinin kendi başlangıç
+          # commit'idir; bot commit'i sonradan gelir. Her zaman ana dalın ucu alınır.
+          ref: main
 
       - name: Yayın paketini hazırla
         run: |

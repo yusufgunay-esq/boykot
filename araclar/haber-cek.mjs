@@ -8,7 +8,7 @@ import { readFile } from 'node:fs/promises';
 import { pathToFileURL } from 'node:url';
 import { httpAl, esZamanli } from './http.mjs';
 import { kanonik, alanAdi } from './lib/url.mjs';
-import { relevans, tekrarAyikla } from './lib/metin.mjs';
+import { relevans, tekrarAyikla, boykotCercevesi } from './lib/metin.mjs';
 import { rssAyristir } from './lib/rss.mjs';
 import { jsonYaz } from './lib/yaz.mjs';
 
@@ -17,7 +17,16 @@ const HEDEF = 'data/haberler.json';
 const AZAMI = 40;
 const GUN = 90;
 
+/* Boykot odaklı sorgu: haber ağının kendisi boykot/ambargo/divestman gündemini tarar.
+   GDELT 429 verdiğinde (tek IP'den sık istek) tek çalışan geniş ağ budur. */
+export const GOOGLE_HABER_SORGUSU = 'boycott OR "BDS movement" OR divestment OR "boycott Israel"';
+export const GOOGLE_HABER_ADRESI = 'https://news.google.com/rss/search?q=' +
+  encodeURIComponent(GOOGLE_HABER_SORGUSU) + '&hl=en-US&gl=US&ceid=US:en';
+
+/* Tüm beslemelerde boykot çerçevesi aranır: Google News'in İngilizce sorgusu yabancı dilli
+   sonuçlar da döndürüyor (Vietnamca ve Lehçe başlıklar görüldü); çerçeve onları kendiliğinden eler. */
 export const RSS_KAYNAKLARI = [
+  { ad: 'Google News · boykot araması', url: GOOGLE_HABER_ADRESI },
   { ad: 'BDS Movement', url: 'https://bdsmovement.net/rss.xml' },
   { ad: 'The Electronic Intifada', url: 'https://electronicintifada.net/rss.xml' },
   { ad: 'Middle East Eye', url: 'https://www.middleeasteye.net/rss' },
@@ -45,7 +54,8 @@ function gdeltKayitlari(paket) {
     url: a.url || '',
     tarih: tarihCoz(a.seendate || a.date),
     ozet: a.domain || '',
-    kaynakAd: a.domain || alanAdi(a.url)
+    kaynakAd: a.domain || alanAdi(a.url),
+    cerceve: false /* GDELT sorgusunun kendisi boykot/BDS/divestman terimlerini tarar */
   }));
 }
 
@@ -55,7 +65,8 @@ function rssKayitlari(beslemeler) {
     url: k.url || '',
     tarih: k.tarih,
     ozet: k.ozet || '',
-    kaynakAd: b.ad || alanAdi(k.url)
+    kaynakAd: k.yayinci || b.ad || alanAdi(k.url),
+    cerceve: b.cerceve !== false
   })));
 }
 
@@ -74,10 +85,16 @@ export function haberleriDerle({ gdelt, rss, sirketler, simdi = new Date(), azam
 
     let enIyi = null, enIyiPuan = 0;
     for (const s of sirketler) {
-      const puan = relevans(a.baslik + ' ' + a.ozet, s);
+      /* Yalnız başlık okunur: özette geçen marka adı haberi o şirketin haberi yapmaz.
+         Ölçüm (2026-12-11, 75 canlı RSS kaydı): özet üzerinden eşleşen 13 kaydın hiçbiri
+         o şirketin boykotuyla ilgili değildi; başlıkta şirket geçen kayıt sayısı 0'dı. */
+      const puan = relevans(a.baslik, s);
       if (puan > enIyiPuan) { enIyi = s; enIyiPuan = puan; }
     }
     if (!enIyi) continue;
+    /* Boykot odaklı kaynaklarda çerçeve sorgunun kendisindedir; genel haber beslemesinde
+       ise boykot/ambargo/emek/askeri tedarik gündemi aranır. */
+    if (a.cerceve !== false && !boykotCercevesi((a.baslik || '') + ' ' + (a.ozet || ''))) continue;
 
     eslesen.push({
       sirketId: enIyi.id,
@@ -92,8 +109,20 @@ export function haberleriDerle({ gdelt, rss, sirketler, simdi = new Date(), azam
   /* Aynı URL ve ≥%85 benzer başlık tekilleştirilir; daha yüksek relevans önce gelir. */
   eslesen.sort((a, b) => b._puan - a._puan || String(b.tarih).localeCompare(String(a.tarih)));
   const tekil = tekrarAyikla(eslesen, { esik: 0.85 });
-  tekil.sort((a, b) => String(b.tarih).localeCompare(String(a.tarih)));
-  return tekil.slice(0, azami).map(({ _puan, ...h }) => h);
+
+  /* Aynı gelişme birkaç kaynakta farklı başlıkla dolaşıyor (Xbox/BDS oyunu dört kaynakta görüldü);
+     kelime benzerliği başka dilli başlıkları yakalamıyor. Şirkete yedi günde en çok iki haber düşer:
+     en yüksek relevans önce sıralandığı için kalan iki kayıt o haftanın en güçlü iki gelişmesidir. */
+  const PENCERE = 7 * 86400000, PAY = 2;
+  const kalan = [], tarihce = new Map();
+  for (const h of tekil) {
+    const tutulan = (tarihce.get(h.sirketId) || []).filter(t => Math.abs(Date.parse(t) - Date.parse(h.tarih)) <= PENCERE);
+    if (tutulan.length >= PAY) continue;
+    tutulan.push(h.tarih); tarihce.set(h.sirketId, tutulan);
+    kalan.push(h);
+  }
+  kalan.sort((a, b) => String(b.tarih).localeCompare(String(a.tarih)));
+  return kalan.slice(0, azami).map(({ _puan, ...h }) => h);
 }
 
 export function kaynakListesi(rss, gdeltKullanildi) {
@@ -132,8 +161,18 @@ async function calistir() {
     rss = [{ ad: 'Fikstür RSS', url: 'https://ornek.test/rss.xml', kayitlar: rssAyristir(xml) }];
   } else {
     try {
-      const y = await httpAl(gdeltAdresi());
-      gdelt = JSON.parse(y.metin); gdeltKullanildi = true;
+      /* GDELT tek IP'den sık isteği JSON değil düz metin uyarıyla yanıtlıyor (HTTP 429).
+         Sınırlandıysak bekleyip yeniden denenir; gövde JSON değilse sessiz yutulmaz. */
+      let y = await httpAl(gdeltAdresi());
+      for (let deneme = 1; y.kod === 429 && deneme <= 2; deneme++) {
+        console.error('GDELT hız sınırı (429), ' + (6 * deneme) + ' sn beklenip yeniden deneniyor.');
+        await new Promise(r => setTimeout(r, 6000 * deneme));
+        y = await httpAl(gdeltAdresi());
+      }
+      const govde = String(y.metin || '').trimStart();
+      if (y.kod !== 200) throw new Error('HTTP ' + y.kod);
+      if (!/^[{[]/.test(govde)) throw new Error('JSON değil (HTTP ' + y.kod + '): ' + govde.slice(0, 60));
+      gdelt = JSON.parse(govde); gdeltKullanildi = true;
     } catch (e) { console.error('GDELT alınamadı: ' + e.message); }
 
     rss = await esZamanli(RSS_KAYNAKLARI.map(b => async () => {

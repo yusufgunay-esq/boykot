@@ -1,5 +1,6 @@
 /* rss.mjs — bağımlılıksız RSS 2.0 / Atom ayrıştırıcı. Girdi metindir; ağa çıkmaz.
-   Çıktı: [{baslik, url, tarih, ozet}] — tarih ISO 8601 ya da null. Test: test/rss.test.mjs */
+   Çıktı: [{baslik, url, tarih, ozet, yayinci}] — tarih ISO 8601 ya da null, yayinci RSS <source> etiketinden.
+   Test: test/rss.test.mjs */
 
 const VARLIK = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
 
@@ -42,11 +43,17 @@ export function rssAyristir(xml) {
   const kayitlar = [];
   for (const m of metin.matchAll(/<item\b[^>]*>([\s\S]*?)<\/item>/gi)) {
     const blok = m[1];
-    const baslik = duz(etiket(blok, 'title'));
+    const yayinci = duz(etiket(blok, 'source'));
+    let baslik = duz(etiket(blok, 'title'));
+    /* Google News başlığın sonuna " - Yayıncı" ekler; yayıncı <source> içinde ayrı durur.
+       İkisini ayırmazsak yayıncı adı başlık sanılır ve haber kaynağı yanlış yazılır. */
+    if (yayinci && baslik.toLowerCase().endsWith(' - ' + yayinci.toLowerCase())) {
+      baslik = baslik.slice(0, -(yayinci.length + 3)).trim();
+    }
     const url = duz(etiket(blok, 'link')) || duz(etiket(blok, 'guid'));
     const tarih = tarihCoz(duz(etiket(blok, 'pubDate')) || duz(etiket(blok, 'dc:date')));
     const ozet = duz(etiket(blok, 'description'));
-    if (baslik && url) kayitlar.push({ baslik, url, tarih, ozet });
+    if (baslik && url) kayitlar.push({ baslik, url, tarih, ozet, yayinci });
   }
   for (const m of metin.matchAll(/<entry\b[^>]*>([\s\S]*?)<\/entry>/gi)) {
     const blok = m[1];

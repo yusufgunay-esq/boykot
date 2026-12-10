@@ -62,6 +62,13 @@ export function relevans(metin, sirket) {
   return puan;
 }
 
+/* Boykot çerçevesi: haberde boykot, ambargo, divestman, protesto, emek veya askeri tedarik
+   gündeminden biri geçmelidir. Şirket adı tek başına haberi boykot haberi yapmaz:
+   "Microsoft servisleri arızadan sonra toparlanıyor" Microsoft'u ilgilendirir ama boykotu ilgilendirmez.
+   Kaynaklar İngilizce olduğu için sözlük İngilizce tutulur. */
+const CERCEVE = /\b(boycott\w*|bds|divest\w*|sanction\w*|embargo\w*|picket\w*|protest\w*|demonstrat\w*|anti-?apartheid|apartheid|activis\w*|union\w*|worker\w*|labou?r\b|military|arms|weapons?\b|resign\w*|suspend\w*|cancel\w*|withdraw\w*|terminat\w*|cut\s+ties)\b/i;
+export const boykotCercevesi = metin => CERCEVE.test(String(metin || ''));
+
 /* Aynı URL ya da ≥esik benzer başlığı olan kayıtları ayıklar; ilk gelen kalır. */
 export function tekrarAyikla(liste, { esik = 0.85, url = x => x.url, baslik = x => x.baslik } = {}) {
   const urller = new Set(), kalan = [];

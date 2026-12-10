@@ -4,7 +4,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
-import { haberleriDerle, tarihCoz, kaynakListesi, gdeltAdresi } from '../araclar/haber-cek.mjs';
+import { haberleriDerle, tarihCoz, kaynakListesi, gdeltAdresi, RSS_KAYNAKLARI, GOOGLE_HABER_ADRESI } from '../araclar/haber-cek.mjs';
 import { rssAyristir } from '../araclar/lib/rss.mjs';
 
 const SIMDI = new Date('2026-11-13T12:00:00Z');
@@ -96,4 +96,54 @@ test('kaynak listesi yalnız kullanılan kaynakları yazar', () => {
   assert.deepEqual(l.map(x => x.ad), ['GDELT DOC 2.0', 'Bir']);
   assert.match(gdeltAdresi(), /^https:\/\/api\.gdeltproject\.org\/api\/v2\/doc\/doc\?/);
   assert.match(gdeltAdresi(), /timespan=90d/);
+});
+
+/* --- Bağlama kararının doğruluğu: yanlış atıf, eksik atıftan daha kötüdür. --- */
+
+test('şirket yalnız özetten geçiyorsa haber o şirkete bağlanmaz', async () => {
+  const h = await kos();
+  assert.ok(!h.some(x => /shipping corridor/i.test(x.baslik)), 'özet eşleşmesi bağlandı');
+});
+
+test('boykot çerçevesi olmayan şirket haberi akışa girmez', async () => {
+  const h = await kos();
+  assert.ok(!h.some(x => /Arizona plant/i.test(x.baslik)), 'çerçevesiz kayıt kaldı');
+  assert.ok(h.some(x => x.sirketId === 'airbnb'), 'çerçeveli RSS haberi düştü');
+});
+
+test('boykot odaklı kaynakta çerçeve sözcüğü aranmaz, yayıncı adı kaynak olur', () => {
+  const h = haberleriDerle({
+    gdelt: null,
+    rss: [{
+      ad: 'Google News · boykot araması', url: 'https://news.google.com/rss/search', cerceve: false,
+      kayitlar: [{ baslik: 'Chevron and Noble Energy deal', url: 'https://ornek.test/gn/1', tarih: '2026-11-10T09:00:00.000Z', ozet: '', yayinci: 'Reuters' }]
+    }],
+    sirketler: SIRKETLER, simdi: SIMDI
+  });
+  assert.equal(h.length, 1);
+  assert.equal(h[0].sirketId, 'chevron');
+  assert.equal(h[0].kaynakAd, 'Reuters');
+});
+
+test('boykot arama adresi kaynak listesinde görünür ve çerçeve ister', () => {
+  assert.match(GOOGLE_HABER_ADRESI, /^https:\/\/news\.google\.com\/rss\/search\?q=/);
+  const gn = RSS_KAYNAKLARI.find(k => k.url === GOOGLE_HABER_ADRESI);
+  assert.ok(gn, 'Google News beslemesi kaynak listesinde yok');
+  assert.notEqual(gn.cerceve, false, 'Google News İngilizce dışı sonuç da veriyor; çerçeve zorunlu');
+});
+
+test('aynı şirketin aynı haftalık haberi kaynak çoğalsa da ikiyi geçmez', () => {
+  const kayitlar = [
+    { baslik: 'Boycott campaigners target Chevron gas field', url: 'https://ornek.test/a1', tarih: '2026-11-10T09:00:00.000Z', ozet: '' },
+    { baslik: 'Chevron boycott expands to new ports', url: 'https://ornek.test/a2', tarih: '2026-11-11T09:00:00.000Z', ozet: '' },
+    { baslik: 'Chevron divestment vote passes at university', url: 'https://ornek.test/a3', tarih: '2026-11-12T09:00:00.000Z', ozet: '' },
+    { baslik: 'Chevron protest enters its third week', url: 'https://ornek.test/a4', tarih: '2026-11-13T09:00:00.000Z', ozet: '' }
+  ];
+  const h = haberleriDerle({
+    gdelt: null,
+    rss: [{ ad: 'Bir', url: 'https://ornek.test/rss', kayitlar }],
+    sirketler: SIRKETLER, simdi: SIMDI
+  });
+  const chevron = h.filter(x => x.sirketId === 'chevron');
+  assert.equal(chevron.length, 2, 'şirket başına haftalık pay aşıldı: ' + chevron.map(x => x.baslik).join(' | '));
 });
