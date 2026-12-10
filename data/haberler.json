@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-09T11:32:51.157Z",
+ "guncelleme": "2026-12-10T03:12:03.563Z",
  "kaynaklar": [
   {
    "ad": "BDS Movement",
@@ -18,17 +18,24 @@
  "haberler": [
   {
    "sirketId": "microsoft",
-   "baslik": "What is neuralese, the AI ‘language’ Microsoft is warning about?",
-   "url": "https://aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss",
-   "kaynakAd": "Al Jazeera",
-   "tarih": "2026-12-09T09:33:43.000Z"
+   "baslik": "Campaigners urge Netherlands to investigate Microsoft hosting Israeli military app in Dutch data centres",
+   "url": "https://middleeasteye.net/live-blog/live-blog-update/campaigners-urge-netherlands-investigate-microsoft-hosting-israeli",
+   "kaynakAd": "Middle East Eye",
+   "tarih": "2026-12-09T23:44:45.000Z"
   },
   {
-   "sirketId": "ford",
-   "baslik": "US Navy reports 14 members died by suicide since war against Iran began",
-   "url": "https://middleeasteye.net/news/us-navy-reports-14-members-died-suicide-war-against-iran-began",
-   "kaynakAd": "Middle East Eye",
-   "tarih": "2026-12-08T22:58:09.000Z"
+   "sirketId": "carrefour",
+   "baslik": "Haiti gang violence drives families from their homes in Carrefour",
+   "url": "https://aljazeera.com/video/newsfeed/2026/12/9/haiti-gang-violence-drives-families-from-their-homes-in-carrefour?traffic_source=rss",
+   "kaynakAd": "Al Jazeera",
+   "tarih": "2026-12-09T22:10:12.000Z"
+  },
+  {
+   "sirketId": "oracle",
+   "baslik": "Trump’s cyber chief pick bought Oracle shares before announcing $7bn deal",
+   "url": "https://aljazeera.com/video/newsfeed/2026/12/9/trumps-cyber-chief-pick-bought-oracle-shares-before-announcing-7bn-deal-2?traffic_source=rss",
+   "kaynakAd": "Al Jazeera",
+   "tarih": "2026-12-09T21:00:51.000Z"
   }
  ]
 }
