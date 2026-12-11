@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-10T23:23:12.243Z",
+ "guncelleme": "2026-12-11T15:15:25.083Z",
  "kaynaklar": [
   {
    "ad": "Google News · boykot araması",
@@ -9,10 +9,6 @@
   {
    "ad": "BDS Movement",
    "url": "https://bdsmovement.net/rss.xml"
-  },
-  {
-   "ad": "The Electronic Intifada",
-   "url": "https://electronicintifada.net/rss.xml"
   },
   {
    "ad": "Middle East Eye",
@@ -26,17 +22,24 @@
  "haberler": [
   {
    "sirketId": "microsoft",
-   "baslik": "House House says it pulled Untitled Goose Game from Xbox Store to support BDS boycott",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5qeFpiMlVZaDdQeEdfZDZMMkU2WUxwYVNFY2Y2cHJBRkxqaFhGd2ttLUJ5XzdWLVJrdDdUTjZJV0xOa2s1?oc=5",
-   "kaynakAd": "Digg",
-   "tarih": "2026-12-10T19:05:57.000Z"
+   "baslik": "Microsoft sets the record straight after 'Big Walk' developer calls for Xbox boycott from the stage at 'T",
+   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNcFAtam52dXRvUm5JNkl5dklQUVFlcktiUFJyVTgzZU1faE82VVRyWFNXbFM5Nk5nQk1jaTRaRl9kUmZBd0xaVXpRempmbHB2NzNUTTgxdFl3ZC1KNU1zVnE4NGR4UXJ4amktUEVxVUx5ZlI3MnQ1bjhRV3B2SUttZHBrcE1FV1lQMmNQcmQ5UGdraFR6UlpiTnNXZDEwZVZzOU9EY2ZNMDZ6UXUxemhjWHhnOVMxZFNBSm41OUg2cG9mV3RqdDI5RDZFX0o2aDBadVFOellDOVdOZ3BkUTNMTS1aeEdNY2tFVjVmTnczNE5BVm1nVzRiaWxCNnR3RTdJaDk2MlF3aWRZMXJWeEQ5UUFfNmpSM1JTaGNMaDgzN0dqOFh4NWfSAasCQVVfeXFMTmhHMFZReGo0RnU1UjRpSlR1dEtPRks1MV9GcXR0eGVreDlhRkxueEdtZ2h1ZHBfWUg2Q2gtTW9WSVFqdTJRdXVlOU93Rjc2Vnlza0R3MXBUM1VlX244YkJ2Z05uckd2RlVuTWs2ZExPbHZibTlTNXhNLTJYYlBmVHlNNkZNanV5YlZXSndkcUpyVXNiSmRmdEphdVVCaHgxQTRCLS1BNjdmSUo1ejZCeEVCakZCN0NETkN0SGtKOVhfTzhXbUVxOUlyRngtOFptQXhvbHRGSlhRNUh4Y0dRR18ta2lYQzRqejVZcl8yNkFEMGxNb3VWb21jM1RPeVkwZjRESFpqM0tOQTBsV3NnQXN0empQOEpld3VROXplbUFRWGVMMHF2Q2NfVWM?oc=5",
+   "kaynakAd": "The Times of India",
+   "tarih": "2026-12-11T11:38:00.000Z"
   },
   {
    "sirketId": "microsoft",
-   "baslik": "House House continues its boycott of Microsoft and removes *Untitled Goose Game from the XBOX Store",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR3FxZ1JmcWw3R1E2YVhReXR5dzdrcUctMVE5dU8wMHEzRHF6aUc5bEtiZXBZcTAyYkxOLVExcnltTkRqbTFhaEZGNmdxdnhaZmJjdHduMnZhRW5BY2pyeDBXUUY2eU1YbDkzQ3JUVGNjU3NEMVA4WjQ1eUJ3Q2MzWnNRQWVWUDJySldQelVJN0ZMMF80OU03b1FKcGVQVVFwQk40cmxkVXNWYzN2VjNhZ0lVMXFNZmUxZTZwSzZfWVhYUFlyTG9oQWZqX1RZUV85ckNwLVVvalM2bGtEazc5TmR3?oc=5",
-   "kaynakAd": "Instant Gaming News",
-   "tarih": "2026-12-10T09:49:39.000Z"
+   "baslik": "Microsoft Reacts To XBOX ‘Boycott’ Following Big Walk’s TGA Speech",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pGZFZhR3ZwVWZLdEZyRDdKT3FQa3pXZWxiV1lnRE50THBDNm9uc2ExMjJVeTVud3BKbm1nUWdtN2Vfbm9vVjU0OHdnVHhhZ1dVN2xkcEh4Q3drT3NtYVQxTnRVY2pJdmdfYmlFWExaYmE0VkJHSjFwRUtuelc3X2lwMXFPNl9QNVZpOHNSSmh3Sk5rV2c?oc=5",
+   "kaynakAd": "Insider Gaming",
+   "tarih": "2026-12-11T11:36:00.000Z"
+  },
+  {
+   "sirketId": "palantir",
+   "baslik": "Pioneer Works Faces Artist Boycott Over Palantir Holiday Party",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR3QtV2duYzEwNXhlcURWbGt5dTdTUmNrYUIyZTZvb0lpWU5OV1Y3ektfRGNMck51OElVSXlRa01odXF2QkI2bVZVXy1CNW1hdkdKQ29vZkoxOERhVWRkZ2dwb0g2N1V4SmxiejRVQWloU3dkeXN5ZFYzNFN4VkxoR080NWNwU0dNZGpTZy1jWm5nZw?oc=5",
+   "kaynakAd": "Yahoo",
+   "tarih": "2026-12-11T03:55:00.000Z"
   },
   {
    "sirketId": "meta",
@@ -51,13 +54,6 @@
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObE81TDNYRl9ZNXVLWjZld1ZwT2VMWm1OanNQcXJDMEpMX0pRRXM5NHRfNzloYnhZaHBEX0ZGSkZuS0lEZjlpU0N4VHRhR2p2RWZJZEdNZHNqeU1YWGhLbDRJTkpxT085aGpXR1d2LUpmVEVCdVNrZVN1SWUtRDVDMVhpY05jczAzTHU3eXRjMVNLNkd1SHU1TWNoS04?oc=5",
    "kaynakAd": "DJ Mag",
    "tarih": "2026-12-09T16:16:00.000Z"
-  },
-  {
-   "sirketId": "palantir",
-   "baslik": "Artists boycott Brooklyn venue for hosting Palantir holiday party: ‘No ICE, no genocide’",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcjZEX3hDaWg4Nnpjdm4yS09MczBmRXZkQ19XT2tmUER0M3MyZkExckFvT1EtTE1YMzlFeVFCRFJyVXlLaTlLVlY4NUhYRWN3YVFOY1F3T2MwdmtJNkd5cTAxbzExZ2RQNEZBZExIZk9ucWFPaWZWMDIzb0trNVFZWFItT1MySUxBZ29PZk92bFdXalpiQjZwSVQxZlFvSkktTkE?oc=5",
-   "kaynakAd": "The Guardian",
-   "tarih": "2026-12-08T17:28:00.000Z"
   }
  ]
 }
