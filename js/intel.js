@@ -37,6 +37,19 @@ function isiCiz() {
   return `<div class="isi" role="img" aria-label="${t('etkinlik')}">${h}</div><p class="isi-not">${t('isiNot')}</p>`;
 }
 
+/* İlk bakışta merkez boş kalmasın: en yeni haber plakası, tıklayınca şirket dosyası. */
+export function haberPlakaCiz() {
+  const el = document.getElementById('haberPlaka'); if (!el || !D) return;
+  const h = (D.HABERLER || []).slice().sort((a, b) => String(b.tarih).localeCompare(String(a.tarih)))[0];
+  const s = h && D.SIRKETLER.find(x => x.id === h.sirketId);
+  if (!h || !s) { el.hidden = true; return; }
+  el.hidden = false; el.dataset.id = s.id;
+  el.setAttribute('aria-label', `${t('sonIstihbarat')}: ${h.baslik} — ${s.ad}`);
+  el.innerHTML = `<span class="hp-ust"><span>${esc(t('sonIstihbarat'))}</span><span>${esc(String(h.tarih).slice(0, 10))}</span></span>`
+    + `<span class="hp-baslik">${esc(h.baslik)}</span>`
+    + `<span class="hp-alt"><span><b>${esc(s.ad)}</b> · ${esc(h.kaynakAd || '')}</span><span class="ok" aria-hidden="true">→</span></span>`;
+}
+
 export function genelCiz() {
   const top = D.SIRKETLER.length, sn = D.SIRKETLER.filter(s => s.durum === 'sonuc').length;
   const olayT = D.SIRKETLER.reduce((a, s) => a + s.zaman.length, 0);
@@ -66,6 +79,7 @@ export function genelCiz() {
    <div class="bolum"><div class="blok-bas"><span class="bas">${t('merkezUlke')}</span><span class="say">${ul.length}</span></div><div class="cubuklar">${ul.map(([k, l]) => `<div class="cubuk"><span class="m" style="text-align:left;color:var(--ikincil)">${esc(k)}</span>${yol(l, umx)}<span class="m">${l.length}</span></div>`).join('')}</div></div>
    <div class="bolum"><div class="blok-bas"><span class="bas">${t('sonIstihbarat')}</span><span class="canli e">${t('canli')}</span></div><ol class="istih">${olaylar().slice(0, 4).map(o => olayHtml(o, 'p')).join('')}</ol></div>
    <div class="dipnot">${t('genelIpucu')}</div>`;
+  haberPlakaCiz();
 }
 
 export function grafikSvg(s) {

@@ -436,6 +436,22 @@ body.secim .k-sag-ust{right:24px}
 .k-sol-alt{left:calc(var(--sol) + 14px);bottom:calc(var(--alt) + 34px)}
 .k-sag-alt{right:calc(var(--sag) + 14px);bottom:calc(var(--alt) + 34px)}
 body.secim .k-sag-alt,body.secim .k-sol-alt{display:none}
+/* Son haber plakası: kürenin sessiz bölgesinde, yardım satırının üstünde. */
+.haber-plaka{position:absolute;left:calc(var(--sol) + 14px);bottom:calc(var(--alt) + 66px);z-index:3;
+  width:min(360px,calc(100% - var(--sol) - 120px));padding:9px 12px 10px;text-align:left;
+  border:1px solid var(--cizgi2);border-left:2px solid var(--aksan);
+  background:color-mix(in srgb,var(--zemin) 90%,transparent);color:var(--metin);cursor:pointer;
+  font-family:var(--sans);transition:border-color .2s,background .2s}
+.haber-plaka:hover,.haber-plaka:focus-visible{border-color:var(--metin);background:color-mix(in srgb,var(--yuzey2) 92%,transparent)}
+.haber-plaka[hidden]{display:none}
+body.secim .haber-plaka,body.ag .haber-plaka,body.brifing .haber-plaka{display:none}
+.haber-plaka .hp-ust,.haber-plaka .hp-alt{display:flex;justify-content:space-between;gap:8px;font-family:var(--mono)}
+.haber-plaka .hp-ust{font-size:9.5px;letter-spacing:.14em;color:var(--sonuk);text-transform:uppercase}
+.haber-plaka .hp-baslik{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;
+  margin-top:6px;font-size:13px;line-height:1.35;font-weight:500}
+.haber-plaka .hp-alt{align-items:baseline;margin-top:7px;font-size:10.5px;color:var(--ikincil)}
+.haber-plaka .hp-alt b{color:var(--aksan);font-weight:500}
+.haber-plaka .hp-alt .ok{color:var(--sonuk)}
 /* Dil geçişi: metin katmanı söner, yeni dilde geri gelir */
 body.dil-gecis .ust,body.dil-gecis .sol,body.dil-gecis .sag,body.dil-gecis .alt,body.dil-gecis .dip,body.dil-gecis #intel,body.dil-gecis .katmanlar,body.dil-gecis .altyazi,body.dil-gecis .br-ust,body.dil-gecis .koor,body.dil-gecis .hud,body.dil-gecis .nisan-etiket{opacity:0;transition:opacity .12s linear!important}
 body.dil-gel .ust,body.dil-gel .sol,body.dil-gel .sag,body.dil-gel .alt,body.dil-gel .dip,body.dil-gel #intel,body.dil-gel .katmanlar,body.dil-gel .altyazi,body.dil-gel .br-ust,body.dil-gel .koor,body.dil-gel .hud,body.dil-gel .nisan-etiket{opacity:1;transition:opacity .16s linear!important}
@@ -546,6 +562,8 @@ body.ag .iw.b{display:none}
   .alt{display:block}.zc{display:none}.gunluk ol{max-height:260px}
   .dip{padding:12px 16px;justify-content:flex-start;text-align:left;display:block}
   .hud.k-sag-ust,.hud.k-sag-alt,.hud.k-sol-alt{display:none}
+  /* Telefonda liste ve günlük kürenin hemen altında; plaka yer kaplamasın. */
+  .haber-plaka{display:none}
   /* Teknik künye (VIEW · ORTHOGRAPHIC / LAYERS) telefonda kürenin üstüne biniyor; sayımlar panellerde zaten var. */
   .hud.k-sol-ust{display:none}
   body{font-size:15px}

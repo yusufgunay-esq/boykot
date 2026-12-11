@@ -7,7 +7,7 @@ import { Ses, sesBagla, sesKilidiKur } from './ses.js';
    dinamik yüklenir ve veri isteğiyle paralel başlatılır. */
 const kureYukle = import('./kure.js');
 import { panellerBagla } from './paneller.js';
-import { intelBagla } from './intel.js';
+import { intelBagla, haberPlakaCiz } from './intel.js';
 import { zamanBagla, gunlukCiz, pencereKur, zcCiz } from './zaman.js';
 import { brifingBagla, acilisGoster, acilisHazir, acilisAcikMi, brifingBitir } from './brifing.js';
 import { barkodDegerlendir } from './barkod.js';
@@ -67,6 +67,7 @@ function dilUygula() {
   document.querySelectorAll('[data-t-title]').forEach(el => el.title = t(el.dataset.tTitle));
   document.querySelectorAll('.dil').forEach(b => b.setAttribute('aria-pressed', b.dataset.dil === dil));
   if (!D) return;
+  haberPlakaCiz();
   const hud = $('#hudSol');
   const ag = D.getGorunum && D.getGorunum() === 'ag';
   if (hud) hud.textContent = ag ? t('yardimAg') : t(D.haritaDurumu && D.haritaDurumu() ? 'haritaHata' : 'yardim');
@@ -167,6 +168,11 @@ async function baslat() {
   sesDugmeCiz();
 
   D.hazir = true;
+
+  /* Son haber plakası: dile duyarlı metin ve dosyaya köprü. */
+  const hp = document.getElementById('haberPlaka');
+  if (hp) hp.addEventListener('click', () => { const id = hp.dataset.id; if (id) D.sec(id); });
+  haberPlakaCiz();
 
   /* Bağlantıyla gelen dosya: #chevron → o dosya açılır. Geri/ileri tuşu da çalışır. */
   const hashId = () => decodeURIComponent(location.hash.replace(/^#/, ''));
