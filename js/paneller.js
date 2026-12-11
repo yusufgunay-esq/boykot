@@ -70,7 +70,7 @@ export function tabloCiz() {
   if (el) el.innerHTML = l.length ? l.slice(0, kes).map(s => {
     const ilk = s.zaman[0][0].slice(0, 4), son = s.durum === 'sonuc' ? s.zaman.at(-1)[0].slice(0, 4) : '';
     const secili = D.getSecili();
-    return `<li class="oge" role="option" tabindex="0" data-id="${esc(s.id)}" aria-selected="${secili && secili.id === s.id}" style="--r:${renk(s)}"><span class="mono-k">${s.kod.slice(4)}</span><span style="min-width:0"><span class="ad">${esc(s.ad)}</span><span class="alt-satir"><span class="etiket ${DURUM[s.durum][0]}"><span class="nokta"></span>${durumAd(s.durum)}</span><span class="m">${esc(s.ulke)}</span></span></span><span class="sag-k">${izSvg(s)}<span class="m">${ilk} ${son ? '– ' + son : '→'}</span></span></li>`;
+    return `<li class="oge" role="option" tabindex="0" data-id="${esc(s.id)}" aria-selected="${secili && secili.id === s.id}" style="--r:${renk(s)}"><span class="mono-k">${s.kod.slice(4)}</span><span style="min-width:0"><span class="ad">${esc(s.ad)}</span><span class="alt-satir"><span class="etiket ${DURUM[s.durum][0]}"><span class="nokta"></span>${durumAd(s.durum)}</span><span class="m">${esc(s.ulke)}</span></span></span><span class="sag-k">${izSvg(s)}<span class="m">${ilk} ${son ? '- ' + son : '→'}</span></span></li>`;
   }).join('') + (l.length > kes ? `<li class="daha" role="presentation"><button type="button">${t('dahaFazla', { n: sayiTR(l.length - kes) })}</button></li>` : '') : `<li class="bos">${t('bos')}</li>`;
   D.isaretFiltrele && D.isaretFiltrele(l);
   agCiz(); D.zcCiz && D.zcCiz();
