@@ -30,7 +30,9 @@ function etiketCoz(etiketler, K) {
 export function agYerlesim(tum, gorunen, kategoriler, W, H, kutu) {
   /* Sahne tam ekran; panellerin arasında kalan güvenli kutuya yerleş. */
   const K = kutu || { x: 0, y: 0, w: W, h: H };
-  const dar = K.w < 700, sik = K.w < 620;
+  /* Halka etiketleri kenarda ~112 px ister: 700 eşiği 1280 genişliğinde (güvenli kutu 630)
+     etiketleri tamamen kapatıyordu. 560'ta 1280 hâlâ etiketli, altı kompakt moda düşer. */
+  const dar = K.w < 560, sik = K.w < 620;
   const cx = p(K.x + K.w / 2), cy = p(K.y + K.h / 2);
   const R2 = Math.max(60, dar
     ? Math.min(K.w * 0.43, K.h * 0.42)
