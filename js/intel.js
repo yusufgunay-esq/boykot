@@ -164,6 +164,8 @@ export function sec(id) {
   const s = D.SIRKETLER.find(x => x.id === id); if (!s) return;
   const onceki = D.getSecili(), yeni = !onceki || onceki.id !== id;
   D.secili = s;
+  /* Adres çubuğu dosyayı taşısın: bağlantı paylaşılabilir, geri tuşu çalışır. */
+  try { if (location.hash.slice(1) !== id) history.replaceState(null, '', '#' + id); } catch (e) { /* yok */ }
   D.tabloCiz(); dosyaCiz(s);
   if (matchMedia('(max-width:1023px)').matches) document.getElementById('sahne').scrollIntoView({ behavior: azHareket ? 'auto' : 'smooth' });
   else { const row = document.querySelector(`#liste [data-id="${CSS.escape(id)}"]`); if (row) row.scrollIntoView({ block: 'nearest' }); }
@@ -177,6 +179,7 @@ export function sec(id) {
 
 export function birak() {
   D.secili = null;
+  try { if (location.hash) history.replaceState(null, '', location.pathname + location.search); } catch (e) { /* yok */ }
   document.body.classList.remove('secim');
   D.menzilGizle(); D.nisanGizle && D.nisanGizle();
   document.getElementById('intel').innerHTML = '';

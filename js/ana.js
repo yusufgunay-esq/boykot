@@ -167,6 +167,17 @@ async function baslat() {
   sesDugmeCiz();
 
   D.hazir = true;
+
+  /* Bağlantıyla gelen dosya: #chevron → o dosya açılır. Geri/ileri tuşu da çalışır. */
+  const hashId = () => decodeURIComponent(location.hash.replace(/^#/, ''));
+  const hashSec = () => { const id = hashId(); if (id && D.SIRKETLER.some(s => s.id === id)) D.sec(id); };
+  hashSec();
+  addEventListener('hashchange', () => {
+    const id = hashId(), s = D.getSecili();
+    if (!id) { if (s) D.birak(); return; }
+    if (!s || s.id !== id) hashSec();
+  });
+
   if (acilisAcikMi()) D.renderDuraklat && D.renderDuraklat(true);
   acilisHazir();
 }
