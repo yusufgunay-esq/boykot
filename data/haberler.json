@@ -1,7 +1,11 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-11T15:15:25.083Z",
+ "guncelleme": "2026-12-12T09:41:35.667Z",
  "kaynaklar": [
+  {
+   "ad": "GDELT DOC 2.0",
+   "url": "https://api.gdeltproject.org/"
+  },
   {
    "ad": "Google News · boykot araması",
    "url": "https://news.google.com/rss/search?q=boycott%20OR%20%22BDS%20movement%22%20OR%20divestment%20OR%20%22boycott%20Israel%22&hl=en-US&gl=US&ceid=US:en"
@@ -22,17 +26,17 @@
  "haberler": [
   {
    "sirketId": "microsoft",
-   "baslik": "Microsoft sets the record straight after 'Big Walk' developer calls for Xbox boycott from the stage at 'T",
-   "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNcFAtam52dXRvUm5JNkl5dklQUVFlcktiUFJyVTgzZU1faE82VVRyWFNXbFM5Nk5nQk1jaTRaRl9kUmZBd0xaVXpRempmbHB2NzNUTTgxdFl3ZC1KNU1zVnE4NGR4UXJ4amktUEVxVUx5ZlI3MnQ1bjhRV3B2SUttZHBrcE1FV1lQMmNQcmQ5UGdraFR6UlpiTnNXZDEwZVZzOU9EY2ZNMDZ6UXUxemhjWHhnOVMxZFNBSm41OUg2cG9mV3RqdDI5RDZFX0o2aDBadVFOellDOVdOZ3BkUTNMTS1aeEdNY2tFVjVmTnczNE5BVm1nVzRiaWxCNnR3RTdJaDk2MlF3aWRZMXJWeEQ5UUFfNmpSM1JTaGNMaDgzN0dqOFh4NWfSAasCQVVfeXFMTmhHMFZReGo0RnU1UjRpSlR1dEtPRks1MV9GcXR0eGVreDlhRkxueEdtZ2h1ZHBfWUg2Q2gtTW9WSVFqdTJRdXVlOU93Rjc2Vnlza0R3MXBUM1VlX244YkJ2Z05uckd2RlVuTWs2ZExPbHZibTlTNXhNLTJYYlBmVHlNNkZNanV5YlZXSndkcUpyVXNiSmRmdEphdVVCaHgxQTRCLS1BNjdmSUo1ejZCeEVCakZCN0NETkN0SGtKOVhfTzhXbUVxOUlyRngtOFptQXhvbHRGSlhRNUh4Y0dRR18ta2lYQzRqejVZcl8yNkFEMGxNb3VWb21jM1RPeVkwZjRESFpqM0tOQTBsV3NnQXN0empQOEpld3VROXplbUFRWGVMMHF2Q2NfVWM?oc=5",
-   "kaynakAd": "The Times of India",
-   "tarih": "2026-12-11T11:38:00.000Z"
+   "baslik": "Xbox boycott at The Game Awards 2026: Microsoft responds",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOUhiRUpKV3RXOGRRRlladGdpdHQ1aGVfQlZHNzVQZnVVa1hxaDZ5VmZTVThyVExtSTRUZ2JFZk9QZ1JaSk9jSlFwakljdlZ2TFZPbFhuQkhkN2pFX29WaTNBbnJpa0U4MVJJdzVXNWt1VVVBNS1iM3hqN0pPOU1ONTJ5d2lhOHhjbU5odEgwNGM2YlJLeWhqMHBjTQ?oc=5",
+   "kaynakAd": "Xboxygen",
+   "tarih": "2026-12-11T23:20:26.000Z"
   },
   {
    "sirketId": "microsoft",
-   "baslik": "Microsoft Reacts To XBOX ‘Boycott’ Following Big Walk’s TGA Speech",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZ2pGZFZhR3ZwVWZLdEZyRDdKT3FQa3pXZWxiV1lnRE50THBDNm9uc2ExMjJVeTVud3BKbm1nUWdtN2Vfbm9vVjU0OHdnVHhhZ1dVN2xkcEh4Q3drT3NtYVQxTnRVY2pJdmdfYmlFWExaYmE0VkJHSjFwRUtuelc3X2lwMXFPNl9QNVZpOHNSSmh3Sk5rV2c?oc=5",
-   "kaynakAd": "Insider Gaming",
-   "tarih": "2026-12-11T11:36:00.000Z"
+   "baslik": "Microsoft says it takes ‘human rights seriously’ after game developer calls for a ‘free Palestine’ and a boycott of Xbox",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMjMtc01jTWFscFIzZ0dXSzVHRWJSSS1HQU1hMVFBSnZRbXk5Z1dNOHc2OGdIQkNpdXhrLVhCVnZSVTRtR3hwMFV6dk5zT1FuTXVMZDJ6eEdTa2tYS3BYbEQ2Y29uWVpEMVM3RTlKYkJ0NTBlVnFpSkJCTnUtN253SlRWUjFBeG9aYU9jQW84dGc1bUl5?oc=5",
+   "kaynakAd": "Business Insider",
+   "tarih": "2026-12-11T21:08:00.000Z"
   },
   {
    "sirketId": "palantir",
@@ -49,11 +53,25 @@
    "tarih": "2026-12-10T00:55:14.000Z"
   },
   {
+   "sirketId": "deutsche-bank",
+   "baslik": "Deutsche Bank : interesy z oligarchami , zamykanie kont lewicy",
+   "url": "https://krytykapolityczna.pl/swiat/deutsche-bank-wyciek-danych-debanking-lewicy",
+   "kaynakAd": "krytykapolityczna.pl",
+   "tarih": "2026-12-09T06:30:00.000Z"
+  },
+  {
    "sirketId": "palantir",
-   "baslik": "Pioneer Works faces artist boycott after renting venue out for Palantir party",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObE81TDNYRl9ZNXVLWjZld1ZwT2VMWm1OanNQcXJDMEpMX0pRRXM5NHRfNzloYnhZaHBEX0ZGSkZuS0lEZjlpU0N4VHRhR2p2RWZJZEdNZHNqeU1YWGhLbDRJTkpxT085aGpXR1d2LUpmVEVCdVNrZVN1SWUtRDVDMVhpY05jczAzTHU3eXRjMVNLNkd1SHU1TWNoS04?oc=5",
-   "kaynakAd": "DJ Mag",
-   "tarih": "2026-12-09T16:16:00.000Z"
+   "baslik": "Artists boycott Brooklyn venue for hosting Palantir holiday party: ‘No ICE, no genocide’",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcjZEX3hDaWg4Nnpjdm4yS09MczBmRXZkQ19XT2tmUER0M3MyZkExckFvT1EtTE1YMzlFeVFCRFJyVXlLaTlLVlY4NUhYRWN3YVFOY1F3T2MwdmtJNkd5cTAxbzExZ2RQNEZBZExIZk9ucWFPaWZWMDIzb0trNVFZWFItT1MySUxBZ29PZk92bFdXalpiQjZwSVQxZlFvSkktTkE?oc=5",
+   "kaynakAd": "The Guardian",
+   "tarih": "2026-12-08T17:28:00.000Z"
+  },
+  {
+   "sirketId": "tui",
+   "baslik": "Tô phở và sự lạnh lùng với túi tiền người tiêu dùng",
+   "url": "https://baomoi.com/to-pho-va-su-lanh-lung-voi-tui-tien-nguoi-tieu-dung-c56659334.epi",
+   "kaynakAd": "baomoi.com",
+   "tarih": "2026-12-03T02:30:00.000Z"
   }
  ]
 }
