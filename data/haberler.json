@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-13T21:46:23.809Z",
+ "guncelleme": "2026-12-14T14:18:03.721Z",
  "kaynaklar": [
   {
    "ad": "Google News · boykot araması",
@@ -22,17 +22,24 @@
  "haberler": [
   {
    "sirketId": "microsoft",
+   "baslik": "Microsoft Responds to Big Walk Developer’s Xbox Boycott Call at The Game Awards 2026",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaFc2VVEyU1IyZFFVNGhidXRPdHdLVzlCQmlOdEx0LWIxT0tzUDVCU01CMG1MZ3Zhd2dWOWVIUXBoVlpNNHNVNnpIQVpndkRGd3luNWh2dy1SVUx6X3Y2WU9wTXVrRmhGNTdrQmFGcVBaVUdDZ1FpVnhqX05mQUZDakVBd0RNWXZZSWZvaS1UTQ?oc=5",
+   "kaynakAd": "SavePoint Gaming",
+   "tarih": "2026-12-14T04:01:44.000Z"
+  },
+  {
+   "sirketId": "reebok",
+   "baslik": "Protests in Manchester demand boycott of Reebok for supporting the occupation's football association",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZzlhMDZtLVp5MHU5MVlWRndSTUZLVFdrUThKQVFoek9yVEpqcTN0Mml1RXZJcjY1OGQ3QVhjYUJMMC0xQms3aWg0VzdNdlN0M0c5SVIwZWE4N0lRSzUzS1RjdXhvbnJCNzRTeURVRDNadGdTWXFrM1FycHV6eFNxWGRyQmtmTnpBNlRFWHNMdTJTbGw5ekprU2RuOXRiSWFSbTJ3UG1pNEE2Z01wRTI1SjYzNFA?oc=5",
+   "kaynakAd": "جريدة القدس",
+   "tarih": "2026-12-14T03:18:07.000Z"
+  },
+  {
+   "sirketId": "microsoft",
    "baslik": "Microsoft responds to Big Walk dev's call to 'cancel Game Pass, boycott Xbox, free Palestine' at The Game Awards",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZUdoS2FnNjdTTzNLTGVJbEF2bThfUGJWYk9GV3FFelpUWnotczhkNUVOdVdaMFZxOHJmUGJOYnpIVXpQWnlsLWtEUzRidFd1WVF2azJ6WE83WWx1Y0Y3WEdiWGdoUExKSGg4TGdJS2EwaVZvb2p6Q2lXMjJtcG5rek45Si0xdmtVZzhtdDFpSHg5dkx6U2stdUVBT2dPblN3dzJfTEtOTE5WWHhheFhZVnlrZTNTVVpoRHNEQkFtMVc5eG1jOEhZc1dhRWREVzNUVHNPbVJSU0pJREdGTWZla0JnbmkySUxuUk1RbA?oc=5",
    "kaynakAd": "TweakTown",
    "tarih": "2026-12-13T00:36:14.000Z"
-  },
-  {
-   "sirketId": "microsoft",
-   "baslik": "Microsoft says it takes ‘human rights seriously’ after game developer calls for a ‘free Palestine’ and a boycott of Xbox",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMjMtc01jTWFscFIzZ0dXSzVHRWJSSS1HQU1hMVFBSnZRbXk5Z1dNOHc2OGdIQkNpdXhrLVhCVnZSVTRtR3hwMFV6dk5zT1FuTXVMZDJ6eEdTa2tYS3BYbEQ2Y29uWVpEMVM3RTlKYkJ0NTBlVnFpSkJCTnUtN253SlRWUjFBeG9aYU9jQW84dGc1bUl5?oc=5",
-   "kaynakAd": "Business Insider",
-   "tarih": "2026-12-11T21:08:00.000Z"
   },
   {
    "sirketId": "palantir",
@@ -42,18 +49,11 @@
    "tarih": "2026-12-11T03:55:00.000Z"
   },
   {
-   "sirketId": "meta",
-   "baslik": "Owner of new Waukegan roller rink apologizes after her Facebook comment inviting ICE to 'target' city sparks boycott calls",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOcTk4UkxEVFV0TGZYREo4U2tmTmEtQjdKUHFjMlZDYWlPZldfY2JqcFlOamNpX0dXMmxSRzJJamt1RG82cVY5cW8tdlYyTm9zZmJLc2lTc0RqeVZYRjBocmM1SGQ0VlFVRmNjNE5JZjRXamZDM0wteHdvTXotV3pSZXFtOER1TUNqWC1HSnprTDVPLWItQjg3WmhPbnVFVVZEc1hCdUVNdEY4a2VLQmxlWWJTVmJaaVdodDEzaTFmc3RyUUNwbm9KVm95Rm00VGpVdnZ6bTNqeVdRMWJpRTY3UHk3NGtxYWNhd0M1OS12VGxMcFBqczA5ajgwZw?oc=5",
-   "kaynakAd": "Lake and McHenry County Scanner",
-   "tarih": "2026-12-10T00:55:14.000Z"
-  },
-  {
    "sirketId": "palantir",
-   "baslik": "Artists boycott Brooklyn venue for hosting Palantir holiday party: ‘No ICE, no genocide’",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcjZEX3hDaWg4Nnpjdm4yS09MczBmRXZkQ19XT2tmUER0M3MyZkExckFvT1EtTE1YMzlFeVFCRFJyVXlLaTlLVlY4NUhYRWN3YVFOY1F3T2MwdmtJNkd5cTAxbzExZ2RQNEZBZExIZk9ucWFPaWZWMDIzb0trNVFZWFItT1MySUxBZ29PZk92bFdXalpiQjZwSVQxZlFvSkktTkE?oc=5",
-   "kaynakAd": "The Guardian",
-   "tarih": "2026-12-07T15:57:00.000Z"
+   "baslik": "Pioneer Works faces artist boycott after renting venue out for Palantir party",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObE81TDNYRl9ZNXVLWjZld1ZwT2VMWm1OanNQcXJDMEpMX0pRRXM5NHRfNzloYnhZaHBEX0ZGSkZuS0lEZjlpU0N4VHRhR2p2RWZJZEdNZHNqeU1YWGhLbDRJTkpxT085aGpXR1d2LUpmVEVCdVNrZVN1SWUtRDVDMVhpY05jczAzTHU3eXRjMVNLNkd1SHU1TWNoS04?oc=5",
+   "kaynakAd": "DJ Mag",
+   "tarih": "2026-12-09T16:16:00.000Z"
   }
  ]
 }
