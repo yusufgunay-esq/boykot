@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-15T14:00:30.338Z",
+ "guncelleme": "2026-12-16T08:39:34.632Z",
  "kaynaklar": [
   {
    "ad": "Google News · boykot araması",
@@ -9,6 +9,10 @@
   {
    "ad": "BDS Movement",
    "url": "https://bdsmovement.net/rss.xml"
+  },
+  {
+   "ad": "The Electronic Intifada",
+   "url": "https://electronicintifada.net/rss.xml"
   },
   {
    "ad": "Middle East Eye",
@@ -21,6 +25,13 @@
  ],
  "haberler": [
   {
+   "sirketId": "teva",
+   "baslik": "Over 350 healthcare workers call for boycott of Teva products",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE80NUNHUXBmUnQ2RHRxZm03Z0RtUDFfZlphN0xHbUlsaldxS2tiRHc0N1lqOHFDUkZleXBEdEdtSmpGWXl4QkQ0eWJMMU9WelVHYjVHX1k1MzVsTl85NTlNeUZxOA?oc=5",
+   "kaynakAd": "Irish Examiner",
+   "tarih": "2026-12-15T18:01:00.000Z"
+  },
+  {
    "sirketId": "barclays",
    "baslik": "Boycott Barclays – Day of Action",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LeFV6UTlDaGM1M0VSbHlFMFpQVV9QYm53REl3TXlRNlI5aGZkQndSZ3NqTkREUW52dXZEdGh0U2dqZFo3aTJuLTBHQUk0RDRMS2ZYRnRxbUdzOEdWRHNGWF9QMUYxMEdhR1NZTjdBUGlrR29mUUVyQzZR?oc=5",
@@ -29,24 +40,17 @@
   },
   {
    "sirketId": "microsoft",
+   "baslik": "Microsoft Responds to Big Walk Developer’s Xbox Boycott Call at The Game Awards 2026",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOaFc2VVEyU1IyZFFVNGhidXRPdHdLVzlCQmlOdEx0LWIxT0tzUDVCU01CMG1MZ3Zhd2dWOWVIUXBoVlpNNHNVNnpIQVpndkRGd3luNWh2dy1SVUx6X3Y2WU9wTXVrRmhGNTdrQmFGcVBaVUdDZ1FpVnhqX05mQUZDakVBd0RNWXZZSWZvaS1UTQ?oc=5",
+   "kaynakAd": "SavePoint Gaming",
+   "tarih": "2026-12-14T04:01:44.000Z"
+  },
+  {
+   "sirketId": "microsoft",
    "baslik": "Microsoft responds to Big Walk dev's call to 'cancel Game Pass, boycott Xbox, free Palestine' at The Game Awards",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZUdoS2FnNjdTTzNLTGVJbEF2bThfUGJWYk9GV3FFelpUWnotczhkNUVOdVdaMFZxOHJmUGJOYnpIVXpQWnlsLWtEUzRidFd1WVF2azJ6WE83WWx1Y0Y3WEdiWGdoUExKSGg4TGdJS2EwaVZvb2p6Q2lXMjJtcG5rek45Si0xdmtVZzhtdDFpSHg5dkx6U2stdUVBT2dPblN3dzJfTEtOTE5WWHhheFhZVnlrZTNTVVpoRHNEQkFtMVc5eG1jOEhZc1dhRWREVzNUVHNPbVJSU0pJREdGTWZla0JnbmkySUxuUk1RbA?oc=5",
    "kaynakAd": "TweakTown",
    "tarih": "2026-12-13T00:36:14.000Z"
-  },
-  {
-   "sirketId": "microsoft",
-   "baslik": "Microsoft says it takes ‘human rights seriously’ after game developer calls for a ‘free Palestine’ and a boycott of Xbox",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMjMtc01jTWFscFIzZ0dXSzVHRWJSSS1HQU1hMVFBSnZRbXk5Z1dNOHc2OGdIQkNpdXhrLVhCVnZSVTRtR3hwMFV6dk5zT1FuTXVMZDJ6eEdTa2tYS3BYbEQ2Y29uWVpEMVM3RTlKYkJ0NTBlVnFpSkJCTnUtN253SlRWUjFBeG9aYU9jQW84dGc1bUl5?oc=5",
-   "kaynakAd": "Business Insider",
-   "tarih": "2026-12-11T21:08:00.000Z"
-  },
-  {
-   "sirketId": "palantir",
-   "baslik": "Pioneer Works Faces Artist Boycott Over Palantir Holiday Party",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQR3QtV2duYzEwNXhlcURWbGt5dTdTUmNrYUIyZTZvb0lpWU5OV1Y3ektfRGNMck51OElVSXlRa01odXF2QkI2bVZVXy1CNW1hdkdKQ29vZkoxOERhVWRkZ2dwb0g2N1V4SmxiejRVQWloU3dkeXN5ZFYzNFN4VkxoR080NWNwU0dNZGpTZy1jWm5nZw?oc=5",
-   "kaynakAd": "Yahoo",
-   "tarih": "2026-12-11T03:55:00.000Z"
   }
  ]
 }
