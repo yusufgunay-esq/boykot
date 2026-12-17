@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-16T21:09:21.731Z",
+ "guncelleme": "2026-12-17T05:59:08.983Z",
  "kaynaklar": [
   {
    "ad": "Google News · boykot araması",
@@ -22,17 +22,24 @@
  "haberler": [
   {
    "sirketId": "microsoft",
+   "baslik": "Boomerang Fu pulled from Xbox store in support of BDS boycott against Microsoft",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWUNWN2hWVk9mYUVldDRhbmg0TXBFZ0JsdHVtUUp0Nk5WaVkyT2VuZENuT1RqRHNxZTdEb29sdVRwdXZ4MGpHVWowTlI5M1RZT1daREpOSU5GZUt2SlhqeUgzTEhuN1dLdXZrb19vWEduU2VKWUI4YmszcHBhdFhnNDRMaXlJWUxhWWtnelB1aVlVeVdPLTllV25qRmc0SU5Bak9SVXJnLTRjMlVuNi1SRkxhQlZ1UWx5?oc=5",
+   "kaynakAd": "TrueAchievements",
+   "tarih": "2026-12-16T13:53:21.000Z"
+  },
+  {
+   "sirketId": "barclays",
+   "baslik": "Boycott Barclays – Day of Action",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LeFV6UTlDaGM1M0VSbHlFMFpQVV9QYm53REl3TXlRNlI5aGZkQndSZ3NqTkREUW52dXZEdGh0U2dqZFo3aTJuLTBHQUk0RDRMS2ZYRnRxbUdzOEdWRHNGWF9QMUYxMEdhR1NZTjdBUGlrR29mUUVyQzZR?oc=5",
+   "kaynakAd": "Palestine Solidarity Campaign",
+   "tarih": "2026-12-15T12:44:48.000Z"
+  },
+  {
+   "sirketId": "microsoft",
    "baslik": "Microsoft responds to Big Walk dev's call to 'cancel Game Pass, boycott Xbox, free Palestine' at The Game Awards",
    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNZUdoS2FnNjdTTzNLTGVJbEF2bThfUGJWYk9GV3FFelpUWnotczhkNUVOdVdaMFZxOHJmUGJOYnpIVXpQWnlsLWtEUzRidFd1WVF2azJ6WE83WWx1Y0Y3WEdiWGdoUExKSGg4TGdJS2EwaVZvb2p6Q2lXMjJtcG5rek45Si0xdmtVZzhtdDFpSHg5dkx6U2stdUVBT2dPblN3dzJfTEtOTE5WWHhheFhZVnlrZTNTVVpoRHNEQkFtMVc5eG1jOEhZc1dhRWREVzNUVHNPbVJSU0pJREdGTWZla0JnbmkySUxuUk1RbA?oc=5",
    "kaynakAd": "TweakTown",
    "tarih": "2026-12-13T00:36:14.000Z"
-  },
-  {
-   "sirketId": "microsoft",
-   "baslik": "Microsoft says it takes ‘human rights seriously’ after game developer calls for a ‘free Palestine’ and a boycott of Xbox",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMjMtc01jTWFscFIzZ0dXSzVHRWJSSS1HQU1hMVFBSnZRbXk5Z1dNOHc2OGdIQkNpdXhrLVhCVnZSVTRtR3hwMFV6dk5zT1FuTXVMZDJ6eEdTa2tYS3BYbEQ2Y29uWVpEMVM3RTlKYkJ0NTBlVnFpSkJCTnUtN253SlRWUjFBeG9aYU9jQW84dGc1bUl5?oc=5",
-   "kaynakAd": "Business Insider",
-   "tarih": "2026-12-11T21:08:00.000Z"
   }
  ]
 }
