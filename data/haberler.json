@@ -1,11 +1,7 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-18T12:53:43.088Z",
+ "guncelleme": "2026-12-18T22:05:35.111Z",
  "kaynaklar": [
-  {
-   "ad": "GDELT DOC 2.0",
-   "url": "https://api.gdeltproject.org/"
-  },
   {
    "ad": "Google News · boykot araması",
    "url": "https://news.google.com/rss/search?q=boycott%20OR%20%22BDS%20movement%22%20OR%20divestment%20OR%20%22boycott%20Israel%22&hl=en-US&gl=US&ceid=US:en"
@@ -25,18 +21,32 @@
  ],
  "haberler": [
   {
+   "sirketId": "microsoft",
+   "baslik": "Microsoft faces a boycott campaign over Israel that reached Xbox",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FZ2xMZzBxS1c4NWNnSGNkWlZzY1MtUTR3M1hYX3RKcmNnSUJiVnc0UV9ONFhfTGJyeFNtTUdYMWlBU3ByNDNGbmU4WVNMNGFWbUY1WGZWOHctdkhNZ3FaeGY5OU1KUk9fMVUxTkdRbUhwZw?oc=5",
+   "kaynakAd": "qz.com",
+   "tarih": "2026-12-18T17:14:05.000Z"
+  },
+  {
+   "sirketId": "amazon",
+   "baslik": "Amazon added to BDS Divestment Shortlist for role in Gaza war crimes, Quaker organization divests",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc01KVkk2Q3V3dUVXeURRMnJsdVNaR1dncmpzRW5SMVYyMTE5NlJmbk5iMTdreEMyaG41MkNfSTZsZUZ2WlF6NWFocjVhT1B3bGFYUTB1eFp0U0lfQ3ctbXFkMkNJaVNtcjdMQmxOQWlORzFuQTVmUVpZVXlnNzNZb0Zja0pTY3pkdzJ0QWpZMk9NN1VNWEpsQndrUGZsWUN0bnFNNmVTZEhaTmltdTdEZVBn?oc=5",
+   "kaynakAd": "American Friends Service Committee",
+   "tarih": "2026-12-18T16:16:10.000Z"
+  },
+  {
+   "sirketId": "microsoft",
+   "baslik": "Another Studio Joins the Xbox Boycott and Stops Selling One of Its Most Popular Games on the Company’s Store",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdVlYaFdVS0VQWkVVaXV1S2FzdHA4djBvaG5DVFBTMXRqNG5uN3VHWWRnVV9HcjZvc2JWLWJNdlFwRm1zeFBDSkh6Vzk4WUc4dnNIQmExQUIyd1psT1diRmVCY25NaERGS0lPR19BRU43QjlXSFgyMnZHWnRVWE1Dck03bmtzVUVNbVRQNnY0SC1DQ252akVzQm5GN0ZNNzY0b1d3QjBQeGJ1eTF4VWE0NTlmUHQxUFNQSjREZ0ZxOU5pQXpDQTJzYklOYnRQYm5XeUZVNExGUQ?oc=5",
+   "kaynakAd": "LevelUp",
+   "tarih": "2026-12-18T16:03:57.000Z"
+  },
+  {
    "sirketId": "meta",
    "baslik": "Elderly taxi driver granted bail over Facebook repost allegedly urging public to boycott election",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWURQSjF5ZHlremRlX3VlNkZWaDVkdVVIRTh0clB5aUlRV0h4X0Z3OW4tSzB5Y2dFdFRRVEpwMHAxNjdYeVJFN29pSmtMT0dUemlFbWdFU3E0bHFuQ216ZThuWGVyQl9TTjFoRUs5cXk5RG4zdTRCSWNiSUx5X1RRQTJMYUJTNG1IY2tYaHU2RldlZGpaZW5kSWItSTdIUllsLU41TEY1MkNRYnFwOG5fdGFXNE5EUVN2SzhfOElRd3QwT29lTTd6S3EtTWU?oc=5",
    "kaynakAd": "Hong Kong Free Press HKFP",
    "tarih": "2026-12-18T10:27:13.000Z"
-  },
-  {
-   "sirketId": "microsoft",
-   "baslik": "Xbox boycott: Boomerang Fu pulled from the Xbox Store",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSkJfbnZYRWhCVHVsVGw5TFNxUGZzZm9ndTJjbmV2QzQ2NGRleE1KR19kRjVhSllVbUltaVN0RHVWYUZUaElGdjhqX1hWQ0FsVHBVZ1ZnQjIwMTRiZFZ4UGxpRWtNUnpaS3E5T2sxV1ZxRHRGYU12LXhNVzNYVUx4bW52NWpGNUJkbmJQMVZMWTBZdkxXUkFN?oc=5",
-   "kaynakAd": "Xboxygen",
-   "tarih": "2026-12-18T04:45:31.000Z"
   },
   {
    "sirketId": "microsoft",
@@ -51,13 +61,6 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY243aGhybVVJR2dHLXFEQ3lSbmZ0cjBlOHY3OEU1VkdCTUFYckpsS1RSRUZIMk5xSGFkNV9JXzI3WHk1c1ktcE5GREZWWDhSbUpBaUFIb3pUSFRwQmtYRXNFMlRuU0FrWjBYT0JzTmZxdjVsOWRNQjQ4QzNmd0ZIQ1MzaEhlcUE2T3FhdjBNcDZ0enV1OFE?oc=5",
    "kaynakAd": "Variety",
    "tarih": "2026-12-10T08:00:00.000Z"
-  },
-  {
-   "sirketId": "deutsche-bank",
-   "baslik": "Deutsche Bank : interesy z oligarchami , zamykanie kont lewicy",
-   "url": "https://krytykapolityczna.pl/swiat/deutsche-bank-wyciek-danych-debanking-lewicy",
-   "kaynakAd": "krytykapolityczna.pl",
-   "tarih": "2026-12-09T06:30:00.000Z"
   }
  ]
 }
