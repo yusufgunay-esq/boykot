@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-17T22:10:41.564Z",
+ "guncelleme": "2026-12-18T05:30:32.534Z",
  "kaynaklar": [
   {
    "ad": "Google News · boykot araması",
@@ -40,6 +40,13 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY243aGhybVVJR2dHLXFEQ3lSbmZ0cjBlOHY3OEU1VkdCTUFYckpsS1RSRUZIMk5xSGFkNV9JXzI3WHk1c1ktcE5GREZWWDhSbUpBaUFIb3pUSFRwQmtYRXNFMlRuU0FrWjBYT0JzTmZxdjVsOWRNQjQ4QzNmd0ZIQ1MzaEhlcUE2T3FhdjBNcDZ0enV1OFE?oc=5",
    "kaynakAd": "Variety",
    "tarih": "2026-12-11T05:53:00.000Z"
+  },
+  {
+   "sirketId": "palantir",
+   "baslik": "Artists boycott Brooklyn venue for hosting Palantir holiday party: ‘No ICE, no genocide’",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcjZEX3hDaWg4Nnpjdm4yS09MczBmRXZkQ19XT2tmUER0M3MyZkExckFvT1EtTE1YMzlFeVFCRFJyVXlLaTlLVlY4NUhYRWN3YVFOY1F3T2MwdmtJNkd5cTAxbzExZ2RQNEZBZExIZk9ucWFPaWZWMDIzb0trNVFZWFItT1MySUxBZ29PZk92bFdXalpiQjZwSVQxZlFvSkktTkE?oc=5",
+   "kaynakAd": "The Guardian",
+   "tarih": "2026-12-08T08:00:00.000Z"
   }
  ]
 }
