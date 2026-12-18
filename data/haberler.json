@@ -1,7 +1,11 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-18T05:30:32.534Z",
+ "guncelleme": "2026-12-18T12:53:43.088Z",
  "kaynaklar": [
+  {
+   "ad": "GDELT DOC 2.0",
+   "url": "https://api.gdeltproject.org/"
+  },
   {
    "ad": "Google News · boykot araması",
    "url": "https://news.google.com/rss/search?q=boycott%20OR%20%22BDS%20movement%22%20OR%20divestment%20OR%20%22boycott%20Israel%22&hl=en-US&gl=US&ceid=US:en"
@@ -21,6 +25,20 @@
  ],
  "haberler": [
   {
+   "sirketId": "meta",
+   "baslik": "Elderly taxi driver granted bail over Facebook repost allegedly urging public to boycott election",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOWURQSjF5ZHlremRlX3VlNkZWaDVkdVVIRTh0clB5aUlRV0h4X0Z3OW4tSzB5Y2dFdFRRVEpwMHAxNjdYeVJFN29pSmtMT0dUemlFbWdFU3E0bHFuQ216ZThuWGVyQl9TTjFoRUs5cXk5RG4zdTRCSWNiSUx5X1RRQTJMYUJTNG1IY2tYaHU2RldlZGpaZW5kSWItSTdIUllsLU41TEY1MkNRYnFwOG5fdGFXNE5EUVN2SzhfOElRd3QwT29lTTd6S3EtTWU?oc=5",
+   "kaynakAd": "Hong Kong Free Press HKFP",
+   "tarih": "2026-12-18T10:27:13.000Z"
+  },
+  {
+   "sirketId": "microsoft",
+   "baslik": "Xbox boycott: Boomerang Fu pulled from the Xbox Store",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSkJfbnZYRWhCVHVsVGw5TFNxUGZzZm9ndTJjbmV2QzQ2NGRleE1KR19kRjVhSllVbUltaVN0RHVWYUZUaElGdjhqX1hWQ0FsVHBVZ1ZnQjIwMTRiZFZ4UGxpRWtNUnpaS3E5T2sxV1ZxRHRGYU12LXhNVzNYVUx4bW52NWpGNUJkbmJQMVZMWTBZdkxXUkFN?oc=5",
+   "kaynakAd": "Xboxygen",
+   "tarih": "2026-12-18T04:45:31.000Z"
+  },
+  {
    "sirketId": "microsoft",
    "baslik": "Boomerang Fu pulled from Xbox store in support of BDS boycott against Microsoft",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWUNWN2hWVk9mYUVldDRhbmg0TXBFZ0JsdHVtUUp0Nk5WaVkyT2VuZENuT1RqRHNxZTdEb29sdVRwdXZ4MGpHVWowTlI5M1RZT1daREpOSU5GZUt2SlhqeUgzTEhuN1dLdXZrb19vWEduU2VKWUI4YmszcHBhdFhnNDRMaXlJWUxhWWtnelB1aVlVeVdPLTllV25qRmc0SU5Bak9SVXJnLTRjMlVuNi1SRkxhQlZ1UWx5?oc=5",
@@ -28,25 +46,18 @@
    "tarih": "2026-12-16T13:53:21.000Z"
   },
   {
-   "sirketId": "barclays",
-   "baslik": "Boycott Barclays – Day of Action",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1LeFV6UTlDaGM1M0VSbHlFMFpQVV9QYm53REl3TXlRNlI5aGZkQndSZ3NqTkREUW52dXZEdGh0U2dqZFo3aTJuLTBHQUk0RDRMS2ZYRnRxbUdzOEdWRHNGWF9QMUYxMEdhR1NZTjdBUGlrR29mUUVyQzZR?oc=5",
-   "kaynakAd": "Palestine Solidarity Campaign",
-   "tarih": "2026-12-15T12:44:48.000Z"
-  },
-  {
    "sirketId": "microsoft",
    "baslik": "Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY243aGhybVVJR2dHLXFEQ3lSbmZ0cjBlOHY3OEU1VkdCTUFYckpsS1RSRUZIMk5xSGFkNV9JXzI3WHk1c1ktcE5GREZWWDhSbUpBaUFIb3pUSFRwQmtYRXNFMlRuU0FrWjBYT0JzTmZxdjVsOWRNQjQ4QzNmd0ZIQ1MzaEhlcUE2T3FhdjBNcDZ0enV1OFE?oc=5",
    "kaynakAd": "Variety",
-   "tarih": "2026-12-11T05:53:00.000Z"
+   "tarih": "2026-12-10T08:00:00.000Z"
   },
   {
-   "sirketId": "palantir",
-   "baslik": "Artists boycott Brooklyn venue for hosting Palantir holiday party: ‘No ICE, no genocide’",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcjZEX3hDaWg4Nnpjdm4yS09MczBmRXZkQ19XT2tmUER0M3MyZkExckFvT1EtTE1YMzlFeVFCRFJyVXlLaTlLVlY4NUhYRWN3YVFOY1F3T2MwdmtJNkd5cTAxbzExZ2RQNEZBZExIZk9ucWFPaWZWMDIzb0trNVFZWFItT1MySUxBZ29PZk92bFdXalpiQjZwSVQxZlFvSkktTkE?oc=5",
-   "kaynakAd": "The Guardian",
-   "tarih": "2026-12-08T08:00:00.000Z"
+   "sirketId": "deutsche-bank",
+   "baslik": "Deutsche Bank : interesy z oligarchami , zamykanie kont lewicy",
+   "url": "https://krytykapolityczna.pl/swiat/deutsche-bank-wyciek-danych-debanking-lewicy",
+   "kaynakAd": "krytykapolityczna.pl",
+   "tarih": "2026-12-09T06:30:00.000Z"
   }
  ]
 }
