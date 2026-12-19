@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-19T12:21:13.029Z",
+ "guncelleme": "2026-12-19T21:25:34.673Z",
  "kaynaklar": [
   {
    "ad": "Google News · boykot araması",
@@ -9,10 +9,6 @@
   {
    "ad": "BDS Movement",
    "url": "https://bdsmovement.net/rss.xml"
-  },
-  {
-   "ad": "The Electronic Intifada",
-   "url": "https://electronicintifada.net/rss.xml"
   },
   {
    "ad": "Middle East Eye",
@@ -24,13 +20,6 @@
   }
  ],
  "haberler": [
-  {
-   "sirketId": "microsoft",
-   "baslik": "Microsoft faces a boycott campaign over Israel that reached Xbox",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FZ2xMZzBxS1c4NWNnSGNkWlZzY1MtUTR3M1hYX3RKcmNnSUJiVnc0UV9ONFhfTGJyeFNtTUdYMWlBU3ByNDNGbmU4WVNMNGFWbUY1WGZWOHctdkhNZ3FaeGY5OU1KUk9fMVUxTkdRbUhwZw?oc=5",
-   "kaynakAd": "qz.com",
-   "tarih": "2026-12-18T17:14:05.000Z"
-  },
   {
    "sirketId": "amazon",
    "baslik": "Amazon added to BDS Divestment Shortlist for role in Gaza war crimes, Quaker organization divests",
@@ -65,13 +54,6 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY243aGhybVVJR2dHLXFEQ3lSbmZ0cjBlOHY3OEU1VkdCTUFYckpsS1RSRUZIMk5xSGFkNV9JXzI3WHk1c1ktcE5GREZWWDhSbUpBaUFIb3pUSFRwQmtYRXNFMlRuU0FrWjBYT0JzTmZxdjVsOWRNQjQ4QzNmd0ZIQ1MzaEhlcUE2T3FhdjBNcDZ0enV1OFE?oc=5",
    "kaynakAd": "Variety",
    "tarih": "2026-12-10T08:00:00.000Z"
-  },
-  {
-   "sirketId": "palantir",
-   "baslik": "Artists boycott Brooklyn venue for hosting Palantir holiday party: ‘No ICE, no genocide’",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOcjZEX3hDaWg4Nnpjdm4yS09MczBmRXZkQ19XT2tmUER0M3MyZkExckFvT1EtTE1YMzlFeVFCRFJyVXlLaTlLVlY4NUhYRWN3YVFOY1F3T2MwdmtJNkd5cTAxbzExZ2RQNEZBZExIZk9ucWFPaWZWMDIzb0trNVFZWFItT1MySUxBZ29PZk92bFdXalpiQjZwSVQxZlFvSkktTkE?oc=5",
-   "kaynakAd": "The Guardian",
-   "tarih": "2026-12-07T08:00:00.000Z"
   }
  ]
 }
