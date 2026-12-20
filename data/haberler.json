@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-19T21:25:34.673Z",
+ "guncelleme": "2026-12-20T05:10:37.902Z",
  "kaynaklar": [
   {
    "ad": "Google News · boykot araması",
@@ -20,6 +20,13 @@
   }
  ],
  "haberler": [
+  {
+   "sirketId": "microsoft",
+   "baslik": "Microsoft faces a boycott campaign over Israel that reached Xbox",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1FZ2xMZzBxS1c4NWNnSGNkWlZzY1MtUTR3M1hYX3RKcmNnSUJiVnc0UV9ONFhfTGJyeFNtTUdYMWlBU3ByNDNGbmU4WVNMNGFWbUY1WGZWOHctdkhNZ3FaeGY5OU1KUk9fMVUxTkdRbUhwZw?oc=5",
+   "kaynakAd": "qz.com",
+   "tarih": "2026-12-18T17:14:05.000Z"
+  },
   {
    "sirketId": "amazon",
    "baslik": "Amazon added to BDS Divestment Shortlist for role in Gaza war crimes, Quaker organization divests",
