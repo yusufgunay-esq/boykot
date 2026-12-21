@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-21T05:48:21.443Z",
+ "guncelleme": "2026-12-21T15:34:08.836Z",
  "kaynaklar": [
   {
    "ad": "Google News · boykot araması",
@@ -9,10 +9,6 @@
   {
    "ad": "BDS Movement",
    "url": "https://bdsmovement.net/rss.xml"
-  },
-  {
-   "ad": "The Electronic Intifada",
-   "url": "https://electronicintifada.net/rss.xml"
   },
   {
    "ad": "Middle East Eye",
@@ -24,6 +20,13 @@
   }
  ],
  "haberler": [
+  {
+   "sirketId": "coca",
+   "baslik": "Campaigners urge Coca-Cola boycott during Christmas over links to 'Israeli' settlements",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcGswZE1Iak0zOTgtWW1GYmlpOUVXaURNTEtFNEtwdWJSOFJBLVFMWTdwbWx4dWRneWlKNk5HR3lma3hnanNNQU00MzQ0THVTUGJaS2dQc2Q1eGx3aUo4WHRsUWpRTFlSNkJCUWtWZTc3dFBlekpFODBiRDFsSzlGMlptRl9fRWNpbG5jQ0RXZ3JEcUFDelZqcUsxbGNrNjdtdzFCV3lqejlfemFHVml1UklMMnVPRDhod2dGV3h3?oc=5",
+   "kaynakAd": "Roya News English",
+   "tarih": "2026-12-20T17:18:37.000Z"
+  },
   {
    "sirketId": "amazon",
    "baslik": "Amazon added to BDS Divestment Shortlist for role in Gaza war crimes, Quaker organization divests",
