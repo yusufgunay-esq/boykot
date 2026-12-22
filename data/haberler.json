@@ -1,7 +1,11 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-22T14:11:21.404Z",
+ "guncelleme": "2026-12-22T23:13:27.530Z",
  "kaynaklar": [
+  {
+   "ad": "Google News · boykot araması",
+   "url": "https://news.google.com/rss/search?q=boycott%20OR%20%22BDS%20movement%22%20OR%20divestment%20OR%20%22boycott%20Israel%22&hl=en-US&gl=US&ceid=US:en"
+  },
   {
    "ad": "BDS Movement",
    "url": "https://bdsmovement.net/rss.xml"
@@ -15,5 +19,27 @@
    "url": "https://www.aljazeera.com/xml/rss/all.xml"
   }
  ],
- "haberler": []
+ "haberler": [
+  {
+   "sirketId": "toyota",
+   "baslik": "Boycott Fades: Toyota Recovers to 10,000 Annual Sales in South Korea for First Time in 7 Years",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Wbl90TlhEUTR0Q1hnWGRxOFo1eFg1ejR3OWFBMlJJV1J6ZU9yWXFKUnc5aU9YX0RYelY2bmpCWGRLSlZKMzhCX0QyTjRmMTctVDhrN0wyanFHVjViM3hWaE1JNG5ydDAyTnV6LW9Dc3JldFBDQ2c?oc=5",
+   "kaynakAd": "BigGo Finance",
+   "tarih": "2026-12-22T12:35:00.000Z"
+  },
+  {
+   "sirketId": "amazon",
+   "baslik": "Amazon added to BDS Divestment Shortlist for role in Gaza war crimes, Quaker organization divests",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQc01KVkk2Q3V3dUVXeURRMnJsdVNaR1dncmpzRW5SMVYyMTE5NlJmbk5iMTdreEMyaG41MkNfSTZsZUZ2WlF6NWFocjVhT1B3bGFYUTB1eFp0U0lfQ3ctbXFkMkNJaVNtcjdMQmxOQWlORzFuQTVmUVpZVXlnNzNZb0Zja0pTY3pkdzJ0QWpZMk9NN1VNWEpsQndrUGZsWUN0bnFNNmVTZEhaTmltdTdEZVBn?oc=5",
+   "kaynakAd": "American Friends Service Committee",
+   "tarih": "2026-12-18T16:16:10.000Z"
+  },
+  {
+   "sirketId": "microsoft",
+   "baslik": "Microsoft Responds to ‘Big Walk’ Developer’s Call for Xbox Boycott, ‘Free Palestine’ Comments in Game Awards Acceptance Speech: ‘We Take Human Rights Seriously’",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY243aGhybVVJR2dHLXFEQ3lSbmZ0cjBlOHY3OEU1VkdCTUFYckpsS1RSRUZIMk5xSGFkNV9JXzI3WHk1c1ktcE5GREZWWDhSbUpBaUFIb3pUSFRwQmtYRXNFMlRuU0FrWjBYT0JzTmZxdjVsOWRNQjQ4QzNmd0ZIQ1MzaEhlcUE2T3FhdjBNcDZ0enV1OFE?oc=5",
+   "kaynakAd": "Variety",
+   "tarih": "2026-12-10T08:00:00.000Z"
+  }
+ ]
 }
