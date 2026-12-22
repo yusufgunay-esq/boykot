@@ -1,7 +1,11 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-21T15:34:08.836Z",
+ "guncelleme": "2026-12-22T00:42:37.989Z",
  "kaynaklar": [
+  {
+   "ad": "GDELT DOC 2.0",
+   "url": "https://api.gdeltproject.org/"
+  },
   {
    "ad": "Google News · boykot araması",
    "url": "https://news.google.com/rss/search?q=boycott%20OR%20%22BDS%20movement%22%20OR%20divestment%20OR%20%22boycott%20Israel%22&hl=en-US&gl=US&ceid=US:en"
@@ -21,11 +25,18 @@
  ],
  "haberler": [
   {
-   "sirketId": "coca",
-   "baslik": "Campaigners urge Coca-Cola boycott during Christmas over links to 'Israeli' settlements",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcGswZE1Iak0zOTgtWW1GYmlpOUVXaURNTEtFNEtwdWJSOFJBLVFMWTdwbWx4dWRneWlKNk5HR3lma3hnanNNQU00MzQ0THVTUGJaS2dQc2Q1eGx3aUo4WHRsUWpRTFlSNkJCUWtWZTc3dFBlekpFODBiRDFsSzlGMlptRl9fRWNpbG5jQ0RXZ3JEcUFDelZqcUsxbGNrNjdtdzFCV3lqejlfemFHVml1UklMMnVPRDhod2dGV3h3?oc=5",
-   "kaynakAd": "Roya News English",
-   "tarih": "2026-12-20T17:18:37.000Z"
+   "sirketId": "carrefour",
+   "baslik": "Carrefour faces Arab boycott calls over Israeli army deal",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUU9GUDhYRmg5UTlienBIN3pQT280YV9hXzVHY005eXBUU3poUjQxa1d3MFYyV1pDUjR3UzdXSlVTSUtpdFlJV1YtcWVKU3R0OXk3M2hDVV82UmJvaWZrRFVvRk5nQm1pVGJ4RlJYOWxVbEZIbHd0eEphWm40Zl8wM3MzOGQxQ2x1Tm5kc0VWZ9IBlAFBVV95cUxOWnNQOGt4QUFXZWp1aGtkbTA5UlRjOWxaN1ZKbktQS1E1QXBmOXh2UEFkTWY3c2VXYjJtamNQUmN4ZExrajlnaWttYU1pNU55eVcxYVpRUTVRRXVtNUJ1QWZjZEtTRUxDeEx2NXE0SUU5LXVOdUtsLWlBNk9leFZ4LTN1LU51NWpWM1dHSXBwY2ZtbUIw?oc=5",
+   "kaynakAd": "The New Arab",
+   "tarih": "2026-12-21T16:49:07.000Z"
+  },
+  {
+   "sirketId": "palantir",
+   "baslik": "Palantir created to gain 'unfair leverage' over 'significant part of Islam', co-founder says",
+   "url": "https://middleeasteye.net/news/palantir-was-created-gain-unfair-leverage-over-islam-co-founder-says",
+   "kaynakAd": "Middle East Eye",
+   "tarih": "2026-12-21T16:34:41.000Z"
   },
   {
    "sirketId": "amazon",
@@ -36,10 +47,10 @@
   },
   {
    "sirketId": "microsoft",
-   "baslik": "Boomerang Fu pulled from Xbox store in support of BDS boycott against Microsoft",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWUNWN2hWVk9mYUVldDRhbmg0TXBFZ0JsdHVtUUp0Nk5WaVkyT2VuZENuT1RqRHNxZTdEb29sdVRwdXZ4MGpHVWowTlI5M1RZT1daREpOSU5GZUt2SlhqeUgzTEhuN1dLdXZrb19vWEduU2VKWUI4YmszcHBhdFhnNDRMaXlJWUxhWWtnelB1aVlVeVdPLTllV25qRmc0SU5Bak9SVXJnLTRjMlVuNi1SRkxhQlZ1UWx5?oc=5",
-   "kaynakAd": "TrueAchievements",
-   "tarih": "2026-12-16T13:53:21.000Z"
+   "baslik": "Another Studio Joins the Xbox Boycott and Stops Selling One of Its Most Popular Games on the Company’s Store",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdVlYaFdVS0VQWkVVaXV1S2FzdHA4djBvaG5DVFBTMXRqNG5uN3VHWWRnVV9HcjZvc2JWLWJNdlFwRm1zeFBDSkh6Vzk4WUc4dnNIQmExQUIyd1psT1diRmVCY25NaERGS0lPR19BRU43QjlXSFgyMnZHWnRVWE1Dck03bmtzVUVNbVRQNnY0SC1DQ252akVzQm5GN0ZNNzY0b1d3QjBQeGJ1eTF4VWE0NTlmUHQxUFNQSjREZ0ZxOU5pQXpDQTJzYklOYnRQYm5XeUZVNExGUQ?oc=5",
+   "kaynakAd": "LevelUp",
+   "tarih": "2026-12-18T16:03:57.000Z"
   },
   {
    "sirketId": "microsoft",
@@ -47,6 +58,13 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY243aGhybVVJR2dHLXFEQ3lSbmZ0cjBlOHY3OEU1VkdCTUFYckpsS1RSRUZIMk5xSGFkNV9JXzI3WHk1c1ktcE5GREZWWDhSbUpBaUFIb3pUSFRwQmtYRXNFMlRuU0FrWjBYT0JzTmZxdjVsOWRNQjQ4QzNmd0ZIQ1MzaEhlcUE2T3FhdjBNcDZ0enV1OFE?oc=5",
    "kaynakAd": "Variety",
    "tarih": "2026-12-10T08:00:00.000Z"
+  },
+  {
+   "sirketId": "deutsche-bank",
+   "baslik": "Deutsche Bank : interesy z oligarchami , zamykanie kont lewicy",
+   "url": "https://krytykapolityczna.pl/swiat/deutsche-bank-wyciek-danych-debanking-lewicy",
+   "kaynakAd": "krytykapolityczna.pl",
+   "tarih": "2026-12-09T06:30:00.000Z"
   }
  ]
 }
