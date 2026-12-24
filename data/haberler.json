@@ -1,11 +1,7 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-23T23:03:38.157Z",
+ "guncelleme": "2026-12-24T06:15:09.895Z",
  "kaynaklar": [
-  {
-   "ad": "GDELT DOC 2.0",
-   "url": "https://api.gdeltproject.org/"
-  },
   {
    "ad": "Google News · boykot araması",
    "url": "https://news.google.com/rss/search?q=boycott%20OR%20%22BDS%20movement%22%20OR%20divestment%20OR%20%22boycott%20Israel%22&hl=en-US&gl=US&ceid=US:en"
@@ -13,10 +9,6 @@
   {
    "ad": "BDS Movement",
    "url": "https://bdsmovement.net/rss.xml"
-  },
-  {
-   "ad": "The Electronic Intifada",
-   "url": "https://electronicintifada.net/rss.xml"
   },
   {
    "ad": "Middle East Eye",
@@ -28,13 +20,6 @@
   }
  ],
  "haberler": [
-  {
-   "sirketId": "coca",
-   "baslik": "Kimberly - Clark vs . Coca - Cola : Which Consumer Staples Company Is Seeing a Better Revenue Trend ?",
-   "url": "https://fool.com/coverage/charts/2026/12/22/kimberly-clark-vs-coca-cola-which-consumer-staples-company-is-seeing-a-better-revenue-trend/?source=iedfolrf0000001",
-   "kaynakAd": "fool.com",
-   "tarih": "2026-12-22T18:15:00.000Z"
-  },
   {
    "sirketId": "amazon",
    "baslik": "Amazon added to BDS Divestment Shortlist for role in Gaza war crimes, Quaker organization divests",
