@@ -1,7 +1,11 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-27T05:53:27.409Z",
+ "guncelleme": "2026-12-27T13:27:27.987Z",
  "kaynaklar": [
+  {
+   "ad": "GDELT DOC 2.0",
+   "url": "https://api.gdeltproject.org/"
+  },
   {
    "ad": "Google News · boykot araması",
    "url": "https://news.google.com/rss/search?q=boycott%20OR%20%22BDS%20movement%22%20OR%20divestment%20OR%20%22boycott%20Israel%22&hl=en-US&gl=US&ceid=US:en"
