@@ -1,6 +1,6 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-27T22:22:04.299Z",
+ "guncelleme": "2026-12-28T06:47:28.746Z",
  "kaynaklar": [
   {
    "ad": "Google News · boykot araması",
@@ -9,6 +9,10 @@
   {
    "ad": "BDS Movement",
    "url": "https://bdsmovement.net/rss.xml"
+  },
+  {
+   "ad": "The Electronic Intifada",
+   "url": "https://electronicintifada.net/rss.xml"
   },
   {
    "ad": "Middle East Eye",
@@ -20,6 +24,13 @@
   }
  ],
  "haberler": [
+  {
+   "sirketId": "mcd",
+   "baslik": "Malaysian homegrown fast-food chain buoyed by KFC, McDonald's boycott to shutter all outlets",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSElpdW5BUGlIcnJvQlZFUkhpNEdCUnFlbUhjZGxodDlJQ2E2QlJLdEZGckhXMUZNaGYxckJ1a0ZyQ1M3d3Nyd0lleHNVRHlEX0VxTGd3blMxdXZCZ2w5NkdJZnhnQVlXWk1BekNjTTgzLUczX1gyY3B0VFg0cHRoZHd1Z0l3SWRRWDRqLVVGZEdkNEY1VEUybGEzWFRiRGhrNXBiXzRwWHNSeUlST0haV1VzaklqM24yUDZHdkhBZGV5a21Mb3V0ZHNUcWt0Vmc4T3NYNXdyMml3aC00QkxrWWxqQ2xFYlk?oc=5",
+   "kaynakAd": "VnExpress International",
+   "tarih": "2026-12-28T03:35:36.000Z"
+  },
   {
    "sirketId": "amazon",
    "baslik": "Amazon added to BDS Divestment Shortlist for role in Gaza war crimes, Quaker organization divests",
