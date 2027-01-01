@@ -1,7 +1,11 @@
 {
  "surum": 1,
- "guncelleme": "2026-12-31T19:56:07.326Z",
+ "guncelleme": "2027-01-01T07:02:19.452Z",
  "kaynaklar": [
+  {
+   "ad": "Google News · boykot araması",
+   "url": "https://news.google.com/rss/search?q=boycott%20OR%20%22BDS%20movement%22%20OR%20divestment%20OR%20%22boycott%20Israel%22&hl=en-US&gl=US&ceid=US:en"
+  },
   {
    "ad": "BDS Movement",
    "url": "https://bdsmovement.net/rss.xml"
@@ -19,5 +23,34 @@
    "url": "https://www.aljazeera.com/xml/rss/all.xml"
   }
  ],
- "haberler": []
+ "haberler": [
+  {
+   "sirketId": "wells-fargo",
+   "baslik": "OK state treasurer says Wells Fargo is no longer participating in energy company boycott",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQY1JRcjRndWtSWjRLTFlXeVNiZl9Yc2JnVWVFTUpkZ2RiMXBEb0FaNGwwM0xhdWNYTlMwcjdQZ3RlblRxbnp0R1VBZjJwU3R3WVh6UnBWSTJsdWdQVHBPSXo0QzRLbThDVGFCR0pENjZ4andub00yY0xhVzJhdUtvb1RmMG8xWlV4RVQxc2NVYTUwd1prTHlBSWpnRFd3NmRXeWJ0dlhfZ0h5N19YX1daTWxoRy02V3B0YXpXbU1KaHlwNUJ1cEE?oc=5",
+   "kaynakAd": "KTUL",
+   "tarih": "2026-12-31T18:49:46.000Z"
+  },
+  {
+   "sirketId": "meta",
+   "baslik": "Saudi Prince Cashes Out $2 Billion in Major Divestment! Stakes Reduced in Citi (C.U), Meta (META.US), Alibaba (BABA.US), and Others",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZFNNTjM0aTJwcWFwT0QyMTFBUllGd0dYS1A5a3Z1bUZJZVdXUkRKbmJDcG1xd2ExSzZkaG9RazR2WHNVeENlMnI4V1JqNFhsVnZFV3RyUHJkd0N2SGxubW9obzN6cHVldmpYZkR0NnpqZTBSeHE1YXo0SDZmUWRiY2pqR1VrVTFuRFVoYTFXNEI4dzI2dFJ6MVRxVzJXOHVEa0d1a2pvTQ?oc=5",
+   "kaynakAd": "Moomoo",
+   "tarih": "2026-12-29T06:57:43.000Z"
+  },
+  {
+   "sirketId": "mcd",
+   "baslik": "Malaysian homegrown fast-food chain buoyed by KFC, McDonald's boycott to shutter all outlets",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOSElpdW5BUGlIcnJvQlZFUkhpNEdCUnFlbUhjZGxodDlJQ2E2QlJLdEZGckhXMUZNaGYxckJ1a0ZyQ1M3d3Nyd0lleHNVRHlEX0VxTGd3blMxdXZCZ2w5NkdJZnhnQVlXWk1BekNjTTgzLUczX1gyY3B0VFg0cHRoZHd1Z0l3SWRRWDRqLVVGZEdkNEY1VEUybGEzWFRiRGhrNXBiXzRwWHNSeUlST0haV1VzaklqM24yUDZHdkhBZGV5a21Mb3V0ZHNUcWt0Vmc4T3NYNXdyMml3aC00QkxrWWxqQ2xFYlk?oc=5",
+   "kaynakAd": "VnExpress International",
+   "tarih": "2026-12-28T03:35:36.000Z"
+  },
+  {
+   "sirketId": "microsoft",
+   "baslik": "Xbox Responds to Big Walk Creator's Boycott Call During Game Awards",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNY243aGhybVVJR2dHLXFEQ3lSbmZ0cjBlOHY3OEU1VkdCTUFYckpsS1RSRUZIMk5xSGFkNV9JXzI3WHk1c1ktcE5GREZWWDhSbUpBaUFIb3pUSFRwQmtYRXNFMlRuU0FrWjBYT0JzTmZxdjVsOWRNQjQ4QzNmd0ZIQ1MzaEhlcUE2T3FhdjBNcDZ0enV1OFE?oc=5",
+   "kaynakAd": "Variety",
+   "tarih": "2026-12-10T08:00:00.000Z"
+  }
+ ]
 }
